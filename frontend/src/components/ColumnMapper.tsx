@@ -162,10 +162,9 @@ export default function ColumnMapper({
                     </p>
                   )}
                 </div>
-                <div className="pt-7">
+                <div className="pt-7" title={field.description}>
                   <HelpCircle
                     className="w-4 h-4 text-gray-400 cursor-help"
-                    title={field.description}
                   />
                 </div>
               </div>
