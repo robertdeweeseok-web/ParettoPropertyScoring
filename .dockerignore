@@ -1,0 +1,42 @@
+# Dependencies
+node_modules
+__pycache__
+*.pyc
+.pytest_cache
+
+# Build outputs
+.next
+dist
+build
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Tests
+tests
+test
+*.test.ts
+*.test.tsx
+
+# Documentation
+*.md
+docs

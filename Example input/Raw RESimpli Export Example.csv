@@ -1,0 +1,332 @@
+First_Name_1,Last_Name_1,Property_Street_Address,Property_City,Property_State,Property_Zip_Code,ListId,TagId,Property_Estimated_Value,valuation.estimatedTotalLiens,Property_House_Type,Property_Lot_Size_Sq_Ft,lastSaleInfo.saleDate,lastSaleInfo.ownershipDuration,lastSaleInfo.saleAmount,InLead
+BRADEN,SPRINGER,2990 Greenleaf Dr,Newalla,OK,74857,Preforeclosure,"ftm 01/26,warm",185000,,Single Family Residence,35589,20230531T00:00:00.000Z,32 Month,130000,No
+JOSEPH,BRAZELL,1130 N Barnes Ave,Oklahoma City,OK,73107,Preforeclosure,"ftm 01/26,warm",188000,,Single Family Residence,2352,20160810T00:00:00.000Z,113 Month,,No
+BRANDON,BROOKINS,3610 60th Ave,Norman,OK,73026,Preforeclosure,"ftm 01/26,warm",292000,,Single Family Residence,108029,20211109T00:00:00.000Z,50 Month,,No
+BRITTANY,SHARP,12951 Mannington Rd,Edmond,OK,73025,Preforeclosure,"ftm 01/26,warm",422000,,Residential - Vacant Land,741,20230501T00:00:00.000Z,32 Month,401000,No
+TONIA,LAXTON,7720 N Madison Ave,Sperry,OK,74073,Preforeclosure,"ftm 01/26,warm",161000,,Single Family Residence,25700,,,,No
+GARY,LANCTOT,2505 N Adams Ave,Oklahoma City,OK,73127,Preforeclosure,"ftm 01/26,warm",150000,,Single Family Residence,7971,20121205T00:00:00.000Z,157 Month,81000,No
+MARK,CORLEY,3105 SW 86TH ST,OKLAHOMA CITY,OK,73111,Preforeclosure,"deceased,ftm 01/26,warm",,,,,,,,No
+MICHELLE,HENDERSON,4 Red Oak Rd,Shawnee,OK,74804,Auctions,"Auction 01/26,Auction date : 1/21/2026",160000,,Single Family Residence,,20050629T00:00:00.000Z,247 Month,60000,No
+LINDA,SMITH,30006 Homer Lane Rd,Shawnee,OK,74801,Auctions,"Auction 01/26,Auction date : 1/21/2026",267000,,Single Family Residence,217800,,,,No
+BRADEN,MEEK,15967 Prairie Rose Dr,Mcloud,OK,74851,Auctions,"Auction 01/26,Auction date : 1/7/2026",247000,,Single Family Residence,,20201215T00:00:00.000Z,61 Month,15000,No
+MICHAEL,CRAWFORD,10 Deer Run Rd,Mcloud,OK,74851,Auctions,"Auction 01/26,Auction date : 1/7/2026",145000,,Mobile Home,65776,20221110T00:00:00.000Z,38 Month,130000,No
+THRYSTEN,NELSON,1819 W Midland St,Shawnee,OK,74804,Auctions,"Auction 01/26,Auction date : 1/7/2026",141000,,Single Family Residence,,20191107T00:00:00.000Z,74 Month,,No
+PARKER,HODGES,6700 Nw 156th St,Edmond,OK,73013,Preforeclosure,"ftm 01/26,warm,listed",249000,,Single Family Residence,5750,20200410T00:00:00.000Z,69 Month,173500,No
+BLADE,MAMULA,11832 S 86th East Ave,Bixby,OK,74008,Preforeclosure,"ftm 01/26,warm",254000,,Single Family Residence,16988,20180601T00:00:00.000Z,91 Month,140000,No
+RICHARD,WINER,2818 N COLTRANE RD,OKLAHOMA CITY,OK,73121,Preforeclosure,"ftm 01/26,cold",,,,,,,,No
+RICHARD,WINER,1601 Sw 77th Ter,Oklahoma City,OK,73159,Preforeclosure,"ftm 01/26,cold",138000,,Single Family Residence,9322,20240730T00:00:00.000Z,18 Month,,No
+RICHARD,WINER,8606 S Camay Ave,Oklahoma City,OK,73159,Preforeclosure,"ftm 01/26,warm",139000,,"Duplex (2 Units, Any Combination)",4748,20240730T00:00:00.000Z,18 Month,,No
+RICHARD,WINER,2201 Doris Ave,Del City,OK,73115,Preforeclosure,"ftm 01/26,cold",131000,,Single Family Residence,6621,20240730T00:00:00.000Z,18 Month,,No
+DAVID,KARR,105 E Marshall Dr,Midwest City,OK,73110,Preforeclosure,"ftm 01/26,warm",172000,,Single Family Residence,7013,20070727T00:00:00.000Z,222 Month,89000,Yes
+KRISTIN,MACDONALD,110806 N 131ST E AVE,COLLINSVILLE,OK,74021,Auctions,"Auction 02/26,Auction date: 2/3/2026",,,,,,,,No
+KYLE,GOODNO,9429 Se 164th St,Norman,OK,73026,Preforeclosure,"ftm 12/25,warm",536000,,Single Family Residence,223463,20201023T00:00:00.000Z,63 Month,390000,No
+AUSTIN,BYNUM,418 Edwards Dr,Norman,OK,73072,Preforeclosure,"ftm 12/25,warm,sold 2025",233000,,Single Family Residence,9148,20161130T00:00:00.000Z,110 Month,159000,No
+JULIE,WILEY,2465 Sw 127th St,Oklahoma City,OK,73170,Preforeclosure,"ftm 12/25,warm",854000,,Single Family Residence,12327,20210419T00:00:00.000Z,57 Month,680000,No
+FRANKLIN,KNOLES,1104 Magnolia Dr,Noble,OK,73068,Preforeclosure,"ftm 12/25,cold,listed",310000,,Single Family Residence,7971,20230113T00:00:00.000Z,36 Month,295000,No
+RICHARD,BOAZ,1052 Nw 7th Pl,Moore,OK,73160,Preforeclosure,"ftm 12/25,listed,cold",168000,,Single Family Residence,6534,20211117T00:00:00.000Z,50 Month,121550,No
+RICKY,MAYNARD,1225 Dakota St,Norman,OK,73069,Preforeclosure,"ftm 12/25,warm",171000,,Single Family Residence,6970,20060428T00:00:00.000Z,237 Month,61500,No
+BENJAMIN,PORTER,1314 Charlotte Ct,Norman,OK,73071,Preforeclosure,"ftm 12/25,warm",215000,,Single Family Residence,6970,20210713T00:00:00.000Z,54 Month,165000,No
+GONZALO,RENTERIA,505 Whispering Oaks Blvd,Moore,OK,73160,Preforeclosure,"ftm 12/25,warm",212000,,Single Family Residence,9060,20210708T00:00:00.000Z,54 Month,167000,No
+DAVID,HAMILTON,9820 N 43rd East Ave,Sperry,OK,74073,Preforeclosure,"ftm 12/25,warm",192000,,Single Family Residence,7362,20080701T00:00:00.000Z,210 Month,96500,No
+KAREN,WATSON,609 E Main St,Collinsville,OK,74021,Preforeclosure,"ftm 12/25,warm",184000,,Single Family Residence,9453,19980724T00:00:00.000Z,330 Month,59500,No
+STEPHEN,CHEATHAM,1018 W Churchill Way,Mustang,OK,73064,"Probate ","ftm 12/25,cold",219000,,Single Family Residence,,,,,No
+Katherine,Torres,2708 Plymouth Ln,Village,OK,73120,"Probate ",ftm 12/25,218000,,Single Family Residence,7667,,,,No
+Charles,Inman,3921 Nw Liberty St,Oklahoma City,OK,73107,"Probate ","ftm 12/25,warm",138000,,Single Family Residence,6752,,,,No
+LAKOTA,FRANKS,5004 Brookdale St,Oklahoma City,OK,73135,Preforeclosure,"ftm 12/25,warm",143000,,Single Family Residence,6970,20210119T00:00:00.000Z,60 Month,89500,No
+ANA,HERNANDEZ,2733 Sw 55th St,Oklahoma City,OK,73119,Preforeclosure,"ftm 12/25,warm",160000,,Single Family Residence,6708,20140403T00:00:00.000Z,141 Month,77000,No
+MILO,NIX,3605 Mockingbird Ln,Midwest City,OK,73110,Preforeclosure,"ftm 12/25,warm",195000,,Single Family Residence,10411,20140723T00:00:00.000Z,138 Month,110000,No
+JONATHAN,HUNT,5725 Nw 32nd St,Oklahoma City,OK,73122,Preforeclosure,"ftm 12/25,cold",197000,,Single Family Residence,9801,20230125T00:00:00.000Z,36 Month,165500,No
+TAYLOR,BRINEY,2405 Sw 50th St,Oklahoma City,OK,73119,Preforeclosure,"ftm 12/25,cold",173000,,Single Family Residence,7013,20230407T00:00:00.000Z,33 Month,169000,No
+MARGARET,GERALDON,703 W Locust St,Tecumseh,OK,74873,Preforeclosure,"ftm 12/25,cold",100000,,Single Family Residence,,20220913T00:00:00.000Z,40 Month,80000,No
+DENISE,TARTER,725 Ranchoak Dr,Yukon,OK,73099,Preforeclosure,"ftm 12/25,warm",178000,,Single Family Residence,,20150831T00:00:00.000Z,125 Month,110000,No
+PAUL,JOHNSON,12412 Elba Dr,Yukon,OK,73099,Preforeclosure,"ftm 12/25,cold",274000,,Single Family Residence,,20240410T00:00:00.000Z,21 Month,267000,No
+TROY,BAKER,722 N Cherry Branch Way,Mustang,OK,73064,Preforeclosure,"ftm 12/25,warm",215000,,Single Family Residence,,20200825T00:00:00.000Z,65 Month,,No
+BRAD,SHUMATE,612 Skyline Dr,El Reno,OK,73036,Preforeclosure,"ftm 12/25,cold",166000,,Single Family Residence,9583,20220413T00:00:00.000Z,45 Month,170000,No
+VICKIE,NETTLES,14692 S Hudson Ave,Bixby,OK,74008,Preforeclosure,"ftm 12/25,warm",260000,,Single Family Residence,6665,20190815T00:00:00.000Z,77 Month,160000,No
+MARTIN,MARTINEZ,7124 Nw 21st St,Bethany,OK,73008,Preforeclosure,"ftm 12/25,warm",149000,,Single Family Residence,6229,20180501T00:00:00.000Z,92 Month,36000,No
+MATTHEW,WEDEL,220 Bluebird Dr,Midwest City,OK,73110,Preforeclosure,"ftm 12/25,warm",185000,,Single Family Residence,9801,20200228T00:00:00.000Z,71 Month,125000,No
+CHRISTIAN,ESPINOZA,1029 Sw 69th St,Oklahoma City,OK,73139,Preforeclosure,"ftm 12/25,warm",140000,,Single Family Residence,6316,20110901T00:00:00.000Z,172 Month,76500,No
+MATTHEW,BUCHTA,1901 Nw 37th St,Oklahoma City,OK,73118,Preforeclosure,"ftm 12/25,cold",229000,,Single Family Residence,6011,20220615T00:00:00.000Z,43 Month,215000,No
+JARED,WILLIAMS,901 Askew Dr,Midwest City,OK,73110,Preforeclosure,"ftm 12/25,cold",143000,,Single Family Residence,8407,20220414T00:00:00.000Z,45 Month,110000,No
+LISA,WYANT,4209 Nw 30th St,Oklahoma City,OK,73112,Preforeclosure,"ftm 12/25,warm",165000,,Single Family Residence,7797,20100428T00:00:00.000Z,189 Month,83000,No
+ROBERTA,SCOGGINS,2312 S Mansfield St,Del City,OK,73115,Preforeclosure,"ftm 12/25,cold,listed",177000,,Single Family Residence,8407,20221026T00:00:00.000Z,39 Month,,No
+TERI,CASH,2809 Nw 21st St,Oklahoma City,OK,73107,Preforeclosure,"ftm 12/25,warm",224000,,Single Family Residence,7492,20180410T00:00:00.000Z,93 Month,205000,No
+DEVON,VANDEVEER,4304 Lunow Dr,Oklahoma City,OK,73135,Preforeclosure,"ftm 12/25,warm",173000,,Single Family Residence,6708,20160229T00:00:00.000Z,119 Month,73000,No
+KRISTAN,MENDOZA,3041 Nw 70th St,Oklahoma City,OK,73116,Preforeclosure,"ftm 12/25,warm",176000,,Single Family Residence,6882,20221230T00:00:00.000Z,37 Month,115000,No
+SELENA,CARDOZA,3918 Nw 32nd St,Oklahoma City,OK,73112,Preforeclosure,"ftm 12/25,warm",173000,,Single Family Residence,8146,20220628T00:00:00.000Z,43 Month,,No
+MARIA,CASTANEDA,3221 Del Rd,Del City,OK,73115,Preforeclosure,"ftm 12/25,warm",150000,,Single Family Residence,8973,20200204T00:00:00.000Z,71 Month,112500,No
+DANIEL,VEITCH,3009 N Holloway Ave,Bethany,OK,73008,Preforeclosure,"ftm 12/25,warm",179000,,Single Family Residence,7884,20151223T00:00:00.000Z,121 Month,,No
+HASSAN,MAZROUEE,12301 Dutch Forest Pl,Edmond,OK,73013,Preforeclosure,"ftm 12/25,warm",1429000,,Single Family Residence,120661,20040914T00:00:00.000Z,256 Month,,No
+CLAY,CLARK,32676 Tincup Dr,Shawnee,OK,74804,Preforeclosure,"ftm 11/25,ftm 12/25",166000,,Single Family Residence,58370,20240723T00:00:00.000Z,18 Month,150000,No
+DEANNA,PAGE,11051 Duffy Rd,Lexington,OK,73051,Preforeclosure,"ftm 11/25,ftm 12/25",188000,,Single Family Residence,108900,20231130T00:00:00.000Z,26 Month,,No
+ROQUE,BENAVIDEZ,609 S Silver Leaf Dr,Moore,OK,73160,Preforeclosure,"ftm 11/25,ftm 12/25",206000,,Single Family Residence,7405,20220617T00:00:00.000Z,43 Month,201000,No
+JOHN,COX,12400 Beryl Ln,Oklahoma City,OK,73170,Preforeclosure,"ftm 11/25,ftm 12/25",574000,,Single Family Residence,10062,20170314T00:00:00.000Z,106 Month,71000,No
+AARON,HARRIS,2920 Woodcrest Creek Dr,Norman,OK,73071,Preforeclosure,"ftm 11/25,ftm 12/25",228000,,Single Family Residence,6534,20110921T00:00:00.000Z,172 Month,136000,No
+JERRY,JOHNSON,4200 Banner Rd,Noble,OK,73068,Preforeclosure,"ftm 11/25,ftm 12/25",278000,,Single Family Residence,108900,20141230T00:00:00.000Z,133 Month,133000,No
+JANNET,CANALES,2513 Sw 90th St,Oklahoma City,OK,73159,Preforeclosure,"ftm 11/25,ftm 12/25",201000,,Single Family Residence,6970,20120731T00:00:00.000Z,162 Month,112500,No
+RONALD,SHOCK,324 E Fairchild Dr,Midwest City,OK,73110,"Tax Sales,Probate ","surplus funds,ftm 12/25,deceased",81000,,Single Family Residence,7623,20250623T00:00:00.000Z,7 Month,,No
+JASON,RUSSELL,18930 Sw 104th,Union City,OK,73090,Preforeclosure,"ftm 11/25,warm",363000,,Rural Residence,6382412,20170517T00:00:00.000Z,103 Month,480000,No
+HAYDEN,PHILLIPS,625 Nw 116th St,Oklahoma City,OK,73114,Preforeclosure,"ftm 11/25,cold",198000,,Single Family Residence,7187,20230308T00:00:00.000Z,33 Month,204000,No
+TORREY,SMITH,1712 Hampton Dr,Del City,OK,73115,Preforeclosure,"ftm 11/25,warm",149000,,Single Family Residence,8407,20220609T00:00:00.000Z,42 Month,,No
+RACHEL,SOHL,1100 Capitol Dr,Edmond,OK,73003,Preforeclosure,"ftm 11/25,cold",235000,,Single Family Residence,6142,20220426T00:00:00.000Z,44 Month,205000,No
+BRANDON,WALLS,133 Sw 11th St,Moore,OK,73160,Auctions,"Auction 02/26,Auction Date: 2/4/2026,warm",186000,,Single Family Residence,8712,20140730T00:00:00.000Z,138 Month,107000,No
+PATRICIA,PUTT,1310 Keystone Ln,Norman,OK,73071,Auctions,"Auction 02/26,Auction Date: 2/4/2026,warm,recalled ",149000,,Single Family Residence,6534,,,,Yes
+JACE,JONES,6609 Nw 130th St,Oklahoma City,OK,73142,Preforeclosure,"ftm 12/25,warm",250000,,Single Family Residence,6882,20120323T00:00:00.000Z,165 Month,143000,No
+PHYLLIS,WATSON,1300 N Nebraska Ave,Oklahoma City,OK,73117,Preforeclosure,"ftm 12/25,warm",252000,,Single Family Residence,6403,20171229T00:00:00.000Z,96 Month,157000,No
+NATHAN,MCGEEHEE,506 E Hudson St,Lexington,OK,73051,Auctions,"Auction 01/26,Auction date: 1/21/2026,cold",170000,,Single Family Residence,42253,20181113T00:00:00.000Z,85 Month,114000,No
+ROBIN,ONDARZA,123 W 176th St,Mounds,OK,74047,Auctions,"Auction 01/26,Auction date: 1/27/2026,warm",228000,,Single Family Residence,7536,,,,No
+Darrell,Clark,9524 Westgate Rd,Oklahoma City,OK,73162,"Probate ","ftm 12/25,warm,zeitblast",144000,,Condominiums (Industrial),,20091111T00:00:00.000Z,193 Month,76000,No
+MANDY,RENEE,6801 Nw 53rd St,Bethany,OK,73008,"Probate ","ftm 12/25,listed",127000,,Single Family Residence,7449,20190606T00:00:00.000Z,78 Month,,No
+WILLIAM,HARRIS,2805 Clermont Pl,Oklahoma City,OK,73116,"absentee,Preforeclosure","enzo dialer ,ftm 12/25",217000,,Single Family Residence,9757,2021-11-22,50 Month,207500,No
+DOUGLAS,BARNWELL,4312 Nw 17th St,Oklahoma City,OK,73107,"absentee,Preforeclosure","enzo dialer ,deceased,ftm 01/26,cold",155000,,Single Family Residence,6316,2003-02-10,275 Month,40000,No
+JENIFER,REDD,1502 W Gemini Rd,Edmond,OK,73003,Preforeclosure,"ftm 11/25,warm,listed",221000,,Single Family Residence,8059,20201120T00:00:00.000Z,61 Month,165000,No
+OPAL,BENNETT,3401 N Hammond Ave,Bethany,OK,73008,Preforeclosure,ftm 11/25,133000,,Single Family Residence,7928,,,,No
+BARBARA,MORBLEY,9217 Apple Dr,Midwest City,OK,73130,Preforeclosure,"ftm 11/25,warm",197000,,Single Family Residence,6055,20010519T00:00:00.000Z,295 Month,,No
+ASIA,GROVE,600 NW 4TH ST Unit 303 N,OKLAHOMA CITY,OK,73102,Preforeclosure,"ftm 11/25,disqualified",,,,,,,,No
+SCOTT,HARRIS,621 Timber Ln,Oklahoma City,OK,73127,Preforeclosure,"ftm 11/25,warm",139000,,Single Family Residence,6839,20131114T00:00:00.000Z,145 Month,70000,No
+SCOTT,HARRIS,7629 Nw 14th St,Oklahoma City,OK,73127,Preforeclosure,"ftm 11/25,cold",191000,,Single Family Residence,6229,20070801T00:00:00.000Z,220 Month,,No
+SCOTT,HARRIS,1513 N Bradley Ave,Oklahoma City,OK,73127,Preforeclosure,"ftm 11/25,warm",181000,,Single Family Residence,6360,20170322T00:00:00.000Z,105 Month,,No
+Keith,Robben,200 Leonard Ln,Midwest City,OK,73110,"Probate ","ftm 12/25,zeitblast",160000,,Single Family Residence,7797,,,,No
+Betty,Bridwell,200 N Sooner Rd,Edmond,OK,73034,"Probate ","ftm 12/25,cold",63971,,Commercial (General),67300,20100709T00:00:00.000Z,185 Month,650000,No
+PHILLIP,ZIMMER,930 N Park Ave,Shawnee,OK,74801,"Probate ","ftm 12/25,warm,zeitblast",116000,,Single Family Residence,,20161128T00:00:00.000Z,109 Month,59000,No
+JEFFERY,KIZER,4612 Forest Hills Dr,Noble,OK,73068,Auctions,"Auction 01/26,Auction date: 1/7/2026,warm,recalled ",200000,,Single Family Residence,7841,20191108T00:00:00.000Z,74 Month,130500,No
+PAUL,BAXTER,509 Cripple Creek Dr,Norman,OK,73071,Auctions,"Auction 01/26,Auction date: 1/7/2026,warm,recalled ",203000,,Single Family Residence,10019,20070914T00:00:00.000Z,220 Month,,No
+STEWERT,FLEISCHMAN,15300 S May Ave,Oklahoma City,OK,73170,"Auctions,absentee","Auction 01/26,Auction date: 1/7/2026,cold,disqualified,enzo dialer ",26950,,Vacant Commercial,24219,20250328T00:00:00.000Z,9 Month,170000,No
+ANTHONY,TURNER,713 Highland Pkwy,Norman,OK,73069,Auctions,"Auction 01/26,Auction date: 1/7/2026,warm,recalled ",207000,,Single Family Residence,8712,20101130T00:00:00.000Z,182 Month,102000,No
+KELLY,BROWNING,1905 Ne 27th Ter,Moore,OK,73160,Auctions,"Auction 01/26,Auction date: 1/7/2026,warm,not interested",302000,,Single Family Residence,7492,20211209T00:00:00.000Z,48 Month,,No
+CALLIE,MAHONEY,104 Oakside Dr,Moore,OK,73160,Auctions,"Auction 01/26,Auction date: 1/7/2026,warm,Engaged – Call,Engaged – Door",174000,,Single Family Residence,7187,20220906T00:00:00.000Z,39 Month,112000,Yes
+ASKEY,CHILES,619 W Clarke St,El Reno,OK,73036,"Probate ","ftm 12/25,warm,zeitblast",103000,,Single Family Residence,,20201201T00:00:00.000Z,60 Month,,No
+KENNETH,LOVE,2617 Sw 82nd St,Oklahoma City,OK,73159,Liens,ftm 10/25,185000,,Single Family Residence,8973,20040525T00:00:00.000Z,259 Month,92000,No
+MICHAEL,LEAF,4605 Woodland Park Ter,Spencer,OK,73084,Liens,ftm 10/25,136000,,Single Family Residence,19602,20250306T00:00:00.000Z,9 Month,147000,No
+ZACHARY,NELSON,1031 PRUETT DR,EDMOND,OK,73013,Liens,ftm 10/25,,,,,,,,No
+RICHARD,SAIZ,3301 N Marilyn Dr,Oklahoma City,OK,73121,Liens,ftm 10/25,208000,,Single Family Residence,111514,20210507T00:00:00.000Z,55 Month,80000,No
+KEOKI,LO,322 NE 14TH ST,OKLAHOMA CITY,OK,73105,Liens,ftm 10/25,,,,,,,,No
+MATHIAS,KNAPP,15440 SE 29TH ST TRLR 6,CHOCTAW,OK,73020,Evictions,ftm 10/25,,,,,,,,No
+ANDREW,MESSERMAN,1217 SEQUOYAH PL  Unit C,EDMOND,OK,73003,"Evictions,Auction/Preforeclosure EDMOND FROM 1/25",ftm 10/25,,,,,,,,No
+ROSEMARIE,PELFREY,6212 ANDERSON DR,CHOCTAW,OK,73020,Evictions,ftm 10/25,,,,,,,,No
+ERICK,MOSER,701 S CIMARRON RD,YUKON,OK,73099,"Evictions,Preforeclosure","ftm 08/24,ftm 11/25",,,,,,,,No
+Carolyn,Wright,8809 E 133rd Pl,Bixby,OK,74008,"Probate ","ftm 12/25,cold",225000,,Single Family Residence,8102,20250410T00:00:00.000Z,8 Month,,No
+Mandy,Williams Tramble,5208 N Sapulpa Ave,Oklahoma City,OK,73112,"Probate ",ftm 12/25,186000,,Single Family Residence,6621,20250313T00:00:00.000Z,9 Month,50000,No
+Lilia,Rodriguez,1245 Sw 18th St,Oklahoma City,OK,73108,"Probate ","ftm 12/25,warm,zeitblast",262000,,Single Family Residence,6839,20131002T00:00:00.000Z,146 Month,82000,No
+Shawna,Rice,3727 Sw 34th St,Oklahoma City,OK,73119,"Probate ,absentee","ftm 12/25,enzo dialer ,zeitblast",146000,,Single Family Residence,10019,,,10000,No
+PEGGY,ROSE,5901 Se 9th St,Midwest City,OK,73110,"Probate ","ftm 12/25,warm,zeitblast",131000,,Single Family Residence,10193,20050913T00:00:00.000Z,243 Month,,No
+SARAH,MCGEE,5006 N CLEEGE AVE,BETHANY,OK,73008,"Preforeclosure,Divorce","ftm 10/25,active,ftm 05/25",,,,,,,,No
+LAYTON,CANNON,16806 COKER RD,SHAWNEE,OK,74801,Preforeclosure,"ftm 10/25,active",,,,,,,,No
+CLIFTON,HAYES,18201 ALMEDA ST,NORMAN,OK,73026,Preforeclosure,"ftm 10/25,active",,,,,,,,No
+ROBERT,COMPTON,4900 NW 150TH ST,EL RENO,OK,73036,Preforeclosure,"ftm 10/25,active",,,,,,,,No
+CARMALIETA,HOLLOWAY,3101 CASTLEROCK RD Unit 55,OKLAHOMA CITY,OK,73120,Preforeclosure,"ftm 10/25,active",,,,,,,,No
+SHELBY,POOLE,4429 Se 44th St,Del City,OK,73135,Preforeclosure,"ftm 01/25,non-active,ftm 12/25",138000,,Single Family Residence,11718,20171106T00:00:00.000Z,98 Month,82000,No
+CARRIE,DAVIS,808 Cottonwood Dr,Moore,OK,73160,Preforeclosure,"ftm 12/24,non-active,ftm 12/25",189000,,Single Family Residence,8886,20090225T00:00:00.000Z,203 Month,97000,No
+KORY,JONES,1200 Magnolia Dr,Noble,OK,73068,"Preforeclosure,Auctions","ftm 12/24,active,Auction 01/26,Auction date: 1/7/2026,cold,disqualified",300000,,Single Family Residence,6926,20230805T00:00:00.000Z,28 Month,,No
+RANDALL,LIMKE,14400 Se 139th St,Newalla,OK,74857,"Preforeclosure,Auctions","ftm 10/24,Auction 02/26,Auction Date: 2/4/2026,warm",305000,,Single Family Residence,222156,19990301T00:00:00.000Z,322 Month,20000,No
+FELICIA,LEWIS,1629 Meyers Pl,Oklahoma City,OK,73111,Preforeclosure,"ftm 10/24,ftm 01/26,warm",122000,,Single Family Residence,6970,20031112T00:00:00.000Z,266 Month,52000,No
+KRISTI,HARRISON,1425 Ne 48th St,Oklahoma City,OK,73111,Preforeclosure,"ftm 07/24,ftm 01/26,warm",145000,,Single Family Residence,8973,19990928T00:00:00.000Z,316 Month,63500,No
+LINDA,CHAPMAN,1408 Sw 84th St,Oklahoma City,OK,73159,"Probate ","ftm 10/25,zeitblast",177000,,Single Family Residence,6926,,,,No
+Tiffany,Ramey,11822 WOODLAND HILLS DR,NICOMA PARK,OK,73020,"Probate ","ftm 10/25,zeitblast",,,,,,,,No
+Taletha,Pfaff,1233 Sw 40th St,Oklahoma City,OK,73109,"Probate ",ftm 10/25,110000,,Single Family Residence,6970,20250623T00:00:00.000Z,6 Month,,No
+ELVIN,BETHEL,704 E Rose Dr,Midwest City,OK,73110,"Probate ,Preforeclosure","ftm 03/25,ftm 12/25",126000,,Single Family Residence,6490,20240828T00:00:00.000Z,17 Month,111000,No
+Robert,Parsons,3229 Sw 47th St,Oklahoma City,OK,73119,"Probate ","ftm 01/25,zeitblast,ftm 01/26,warm",132000,,Single Family Residence,7013,20050503T00:00:00.000Z,248 Month,,No
+AMBER,STEPHENS,1425 Nw 103rd St,Oklahoma City,OK,73114,Preforeclosure,"ftm 12/25,ftm 11/25,active,cold",150000,,Single Family Residence,7100,20221114T00:00:00.000Z,37 Month,140500,No
+JAMES,BEAR,2201 N Roff Ave,Oklahoma City,OK,73107,Preforeclosure,"ftm 12/25,ftm 11/25,active,warm,zeitblast",153000,,Single Family Residence,7144,20161130T00:00:00.000Z,109 Month,,No
+ELIZABETH,PRESTON,4144 Nw 23rd St,Oklahoma City,OK,73107,Preforeclosure,"ftm 12/25,ftm 11/25,active,cold",156000,,Single Family Residence,6229,20230907T00:00:00.000Z,27 Month,136000,No
+JULIE,MONTEZ,637 Nw 113th St,Oklahoma City,OK,73114,Preforeclosure,"ftm 12/25,ftm 11/25,active,cold",216000,,Single Family Residence,7013,20220913T00:00:00.000Z,39 Month,198000,No
+CURTIS,WESTBROOK,512 Nw 139th St,Edmond,OK,73013,"Preforeclosure,Auction/Preforeclosure EDMOND FROM 1/25","ftm 12/25,ftm 11/25,active,warm",211000,,Single Family Residence,8276,20060324T00:00:00.000Z,237 Month,110000,Yes
+MARK,MALONE,14429 Jesse Dr,Choctaw,OK,73020,Preforeclosure,"ftm 12/25,ftm 11/25,active,warm",175000,,Single Family Residence,10542,20150715T00:00:00.000Z,125 Month,81500,No
+DEREK,ALTON,2942 Sw 53rd St,Oklahoma City,OK,73119,Preforeclosure,"ftm 12/25,ftm 11/25,active,warm,zeitblast",164000,,Single Family Residence,7144,20210111T00:00:00.000Z,59 Month,126000,No
+IRIS,FOSTER,2421 Nw 109th St,Oklahoma City,OK,73120,Auctions,"Auction 12/25,Auction date : 12/16/2025,warm,auction 12/25,auction date: 12/16/2025,zeitblast,sold 2025,redemption period",168000,,Single Family Residence,8407,20090309T00:00:00.000Z,201 Month,,No
+LINDA,AILEY,32262 Rattlesnake Hill Rd,Macomb,OK,74852,"Probate ","ftm 12/25,warm,ftm 11/25,zeitblast",102000,,Mobile Home,435600,20071219T00:00:00.000Z,216 Month,22000,No
+HENRY,BECKHAM,4253 Nw 56th Ter,Oklahoma City,OK,73112,Preforeclosure,"ftm 11/25,warm,active",201000,,Single Family Residence,7754,20020627T00:00:00.000Z,282 Month,81000,No
+JEFF,FLIEG,11325 N MAY AVE Unit A,OKLAHOMA CITY,OK,73120,Preforeclosure,"ftm 10/25,cold,disqualified,active",,,,,,,,No
+KEVIN,LU,913 E Hills Dr,Moore,OK,73160,"Preforeclosure,Divorce,Auctions","ftm 09/25,warm,active,ftm 07/24,Auction 01/26,Auction date: 1/7/2026,recalled ",140000,,Single Family Residence,7405,20200923T00:00:00.000Z,64 Month,139000,Yes
+GENNIFER,DE LEON,2015 W Park Pl,Oklahoma City,OK,73106,Preforeclosure,"ftm 10/12,cold,ftm 10/25,active",196000,,Single Family Residence,7013,20220428T00:00:00.000Z,44 Month,195000,No
+ANTHONY,GORDON,2329 Sw Grand Blvd,Oklahoma City,OK,73119,Preforeclosure,"ftm 10/12,cold,ftm 10/25,active",144000,,Single Family Residence,6490,20200904T00:00:00.000Z,63 Month,128000,No
+JESSI,PHILLIPS,17545 NE 220TH ST,LUTHER,OK,73054,Preforeclosure,"ftm 10/25,cold,active",,,,,,,,No
+Lisa,King,4308 N Grove Ave,Warr Acres,OK,73122,"Probate ","ftm 10/25,zeitblast",174000,,Single Family Residence,8276,,,,No
+Scott,Jones,4811 N Asbury Ave,Bethany,OK,73008,"Probate ","ftm 10/25,cold",177000,,Single Family Residence,8189,19990518T00:00:00.000Z,319 Month,45000,No
+JIMMY,HAVENER,26200 Elm St,Calumet,OK,73014,"Probate ","ftm 10/25,warm,zeitblast",175000,,Single Family Residence,87120,20130507T00:00:00.000Z,151 Month,94000,No
+CHARLOTTE,MANNING,102866 S 3290,HARRAH,OK,73120,"Probate ","ftm 10/25,zeitblast",,,,,,,,No
+Deon,Coffey,8 Allenhurst Ave,Oklahoma City,OK,73114,"Probate ","ftm 10/25,warm,zeitblast",162000,,Single Family Residence,7884,20050106T00:00:00.000Z,251 Month,,No
+DARRELL,STANDLEE,44307 E 1070 Rd,Meeker,OK,74855,"Probate ","ftm 10/25,warm",248000,,Single Family Residence,173369,20250110T00:00:00.000Z,11 Month,168500,No
+Ashley,Osborn,713 Wandering Way,Oklahoma City,OK,73170,"Probate ","ftm 10/25,warm,zeitblast",207000,,Single Family Residence,6534,20190927T00:00:00.000Z,75 Month,,No
+JAMES,RIDER,502 S 2nd St,Tecumseh,OK,74873,"Probate ","ftm 10/25,warm,ftm 09/25,zeitblast",92000,,Single Family Residence,,,,,No
+Tevaner,Bradford,8000 N Post Rd,Jones,OK,73049,"Probate ","ftm 10/25,warm,ftm 09/25,zeitblast",136000,,Single Family Residence,153288,20080623T00:00:00.000Z,210 Month,,No
+LESTER,ROBINSON,3605 Vickie Dr,Del City,OK,73115,"Probate ,Preforeclosure","ftm 09/25,zeitblast,ftm 12/25,deceased",147000,,Single Family Residence,7187,20101228T00:00:00.000Z,181 Month,52000,No
+Kaylynn,Millwee,2911 Sw 54th St,Oklahoma City,OK,73119,"Probate ","ftm 11/25,warm,REST-2025-Dec-1-4",142000,,Single Family Residence,7144,20090809T00:00:00.000Z,196 Month,,Yes
+Robert,Miller,4113 Nw 56th Pl,Oklahoma City,OK,73112,"Probate ","ftm 11/25,warm,REST-2025-Dec-1-4,REST-2025-Dec-4-4,zeitblast",186000,,Single Family Residence,6665,,,,No
+Greggrey,Wasemiller,2000 Nw 30th St,Oklahoma City,OK,73118,"Probate,Probate ","ftm 11/25,warm",160000,,Single Family Residence,7013,,,,Yes
+Dawn,Harden,2408 Sw 54th St,Oklahoma City,OK,73119,"Probate,Probate ","ftm 11/25,warm",94000,,Single Family Residence,7013,20250721T00:00:00.000Z,5 Month,,No
+RAYDELL,JOHNSON,4513 Sunset Ter,Spencer,OK,73084,Preforeclosure,"ftm 11/25,warm,REST-2025-Dec-4-12,active,zeitblast",144000,,Single Family Residence,50094,20070829T00:00:00.000Z,220 Month,,No
+LAILA,FARMER,1232 Nw 94th St,Oklahoma City,OK,73114,Preforeclosure,"ftm 11/25,cold,active",117000,,Single Family Residence,7013,20240329T00:00:00.000Z,21 Month,150000,No
+SEAN,MOONEY,18069 Ne 27th St,Harrah,OK,73045,Preforeclosure,"ftm 11/25,warm,active,zeitblast",178000,,Single Family Residence,38768,20040820T00:00:00.000Z,256 Month,72000,No
+TYROD,ELLIS,1713 Honeysuckle Ln,Midwest City,OK,73130,"REsimpli Leads,Preforeclosure","ftm 10/25,active",267000,,Single Family Residence,10890,20200917T00:00:00.000Z,63 Month,200000,Yes
+KELLY,HOUCK,20485 Buffalo Trl,Newalla,OK,74857,"REsimpli Leads,Probate ",ftm 10/25,303000,,Rural Residence,479160,20130424T00:00:00.000Z,152 Month,18000,Yes
+Christine,Leatherman,19600 Se 95th St,Newalla,OK,74857,"REsimpli Leads,Probate ",ftm 10/25,248000,,Mobile Home,87556,20090430T00:00:00.000Z,200 Month,,Yes
+CHRISTOPHER,RAKE,1300 Nw 184th St,Edmond,OK,73012,"REsimpli Leads,,test,Probate ,Preforeclosure,Auction/Preforeclosure EDMOND FROM 1/25","deceased,ftm 10/25,ftm 09/25,active",245000,,Single Family Residence,7667,20160815T00:00:00.000Z,112 Month,145000,Yes
+Christie,White,715 Nw 20th St,Oklahoma City,OK,73103,"REsimpli Leads,Probate ",ftm 10/25,350000,,"Duplex (2 Units, Any Combination)",10498,20250128T00:00:00.000Z,11 Month,,Yes
+BOBBY,WILLIAMS,831 S Choctaw Rd,Choctaw,OK,73020,"REsimpli Leads,,test,Preforeclosure","deceased,ftm 10/25,active",119000,,Single Family Residence,19994,20170206T00:00:00.000Z,106 Month,,Yes
+GREGORY,POWELL,1517 Nw 44th St,Oklahoma City,OK,73118,"REsimpli Leads,Auctions,Liens","Auction 12/25,Auction date : 12/16/2025,warm,auction 12/25,auction date: 12/16/2025,ftm 03/25",209000,,Single Family Residence,6752,20250730T00:00:00.000Z,5 Month,,Yes
+Francis,Franks,9109 Linda Ln,Spencer,OK,73084,"Land,Probate,Probate ","ftm 11/25,warm,zeitblast",65000,,Residential - Vacant Land,216493,2022-08-02,40 Month,75000,No
+John,King,8213 Woodbend Dr,Oklahoma City,OK,73135,"Land,Probate,Probate ","ftm 11/25,warm,zeitblast",292000,,Residential - Vacant Land,39901,2005-05-06,247 Month,,No
+FRANKIE,FLUD,4900 N Indian Meridian,Choctaw,OK,73020,"Land,Probate ","ftm 10/25,zeitblast",1459,,Rural/Agricultural-Vacant Land,1698840,2014-03-31,141 Month,,No
+TERRY,SPENCER,408 Elm St,Midwest City,OK,73110,Preforeclosure,"cold,ftm 11/25,active",155000,,Single Family Residence,8015,20230504T00:00:00.000Z,31 Month,130000,No
+RONNIE,ROBERTSON,1128 Sw 78th Ter,Oklahoma City,OK,73139,Preforeclosure,"ftm 11/25,warm,active,zeitblast",170000,,Single Family Residence,7275,20030529T00:00:00.000Z,271 Month,80000,No
+EUGENE,SPRINGER,456 Timberidge Rd,Harrah,OK,73045,Preforeclosure,"ftm 11/25,warm,active,zeitblast",215000,,Single Family Residence,12763,20050331T00:00:00.000Z,249 Month,106000,No
+JAMES,ARNOLD,4901 Eric Dr,Oklahoma City,OK,73135,"Preforeclosure,,test","deceased,ftm 11/25,cold,active",166000,,Single Family Residence,8407,20241219T00:00:00.000Z,12 Month,,No
+Candy,Burton,3412 Shadybrook Dr,Midwest City,OK,73110,"Preforeclosure,Liens,test","warm,ftm 11/25,active,ftm 01/25,not interested",198000,,Single Family Residence,13286,20190401T00:00:00.000Z,80 Month,130000,No
+SHAY,MCHONE,2020 Nw 45th St,Oklahoma City,OK,73118,Preforeclosure,"ftm 11/25,warm,active",227000,,Single Family Residence,11456,20111123T00:00:00.000Z,169 Month,112500,No
+MICHAEL,ALLEN,8033 Erryn Ln,Oklahoma City,OK,73135,Preforeclosure,"ftm 11/25,cold,active",201000,,Single Family Residence,6229,20231106T00:00:00.000Z,25 Month,96000,No
+JURY,SYHARAJ,949 Sw 24th St,Oklahoma City,OK,73109,Preforeclosure,"ftm 11/25,cold,active",155000,,Single Family Residence,8756,20230714T00:00:00.000Z,29 Month,182000,No
+SINDY,DOMINGUEZ,2601 N Donald Ave,Oklahoma City,OK,73127,Preforeclosure,"ftm 11/25,cold,active",172000,,Single Family Residence,7797,20220729T00:00:00.000Z,41 Month,151000,No
+JOSE,SANTIAGO,1724 Brandon Cir,Norman,OK,73071,Preforeclosure,"ftm 11/25,cold,ftm 10/25,active",182000,,Single Family Residence,8712,20220322T00:00:00.000Z,45 Month,,No
+HASKELL,HEADY,1121 Onyx St,Noble,OK,73068,Preforeclosure,"ftm 11/25,cold,Pending,ftm 10/25,active",178000,,Single Family Residence,8320,20211222T00:00:00.000Z,48 Month,190000,No
+ABBY,ANDERSON,42072 Cadens Trl,Shawnee,OK,74804,",Preforeclosure","ftm 11/25,cold,disqualified,listed,ftm 09/25,active",238000,,Single Family Residence,,20221018T00:00:00.000Z,38 Month,219000,No
+MELANIE,CULP,108 W Maple St,Tecumseh,OK,74873,",Preforeclosure","ftm 11/25,cold,ftm 08/25,active",103000,,Single Family Residence,,20220506T00:00:00.000Z,43 Month,90000,No
+JAMIE,ELLIOTT,1010 N Minnesota Ave,Shawnee,OK,74801,",Preforeclosure,test","deceased,ftm 11/25,cold,ftm 08/25,active",126000,,Single Family Residence,,20200731T00:00:00.000Z,65 Month,85000,No
+ORLANDO,OSBORNE,41703 Bob Crouch Rd,Tecumseh,OK,74873,",Preforeclosure","ftm 11/25,warm,ftm 08/25,active",194000,,Single Family Residence,117612,20181130T00:00:00.000Z,85 Month,125000,No
+Joseph,Mccormick,1005 Nw 24th St,Moore,OK,73160,",Preforeclosure,test","ftm 10/25,active,not interested",143000,,Single Family Residence,5663,20170510T00:00:00.000Z,103 Month,69013,No
+Hoa,Doa,3001 Warwick Way,Moore,OK,73160,",Preforeclosure,test","ftm 10/25,active,not interested",286000,,Single Family Residence,6665,20230414T00:00:00.000Z,32 Month,277000,No
+CRAIG,GRIFFITH,118 S Main St,Macomb,OK,74852,",Probate,Probate ","ftm 11/25,warm,zeitblast",113000,,Mobile Home,,20160407T00:00:00.000Z,116 Month,2500,No
+JEFFERY,KOONTZ,3813 Nw 28th St,Oklahoma City,OK,73107,",Probate,Probate ,Preforeclosure","ftm 10/25,ftm 12/25,deceased",161000,,Single Family Residence,6752,20241119T00:00:00.000Z,14 Month,163000,No
+DOYLE,HOLMES,516 Crosby Blvd,Midwest City,OK,73110,",Preforeclosure","ftm 10/12,ftm 10/25,active",158000,,Single Family Residence,8756,20150106T00:00:00.000Z,131 Month,87000,No
+HEATHER,DOUGLAS,716 Miller Dr,Yukon,OK,73099,",Probate,Probate ","ftm 10/25,warm,zeitblast",191000,,Single Family Residence,,20120905T00:00:00.000Z,159 Month,,No
+MICHAEL,GILLILAND,5920 N College St,Warr Acres,OK,73122,",Inherited - Probate,Probate,Probate ","ftm 08/25,ftm 10/25,warm,zeitblast",152000,,Single Family Residence,8407,19980930T00:00:00.000Z,327 Month,,No
+JOE,BOYD,2633 Kent Dr,Village,OK,73120,"Evictions,test,Tax Sales","ftm 10/25,cold,not interested,surplus funds",134000,,Single Family Residence,7536,20250609T00:00:00.000Z,7 Month,133750,No
+Umama,Adil,8921 Nw 109th Ter,Oklahoma City,OK,73162,"Evictions,test","ftm 10/25,warm,ftm 09/25,not interested",444000,,"Duplex (2 Units, Any Combination)",2178,20230315T00:00:00.000Z,33 Month,330000,No
+Brian,Mcgee,5006 N Cleege Ave,Bethany,OK,73008,"Preforeclosure,Preforeclosure","ftm 10/25,cold",,,,,,,,No
+KENNETH,RANDLE,1304 S Locust Dr,Midwest City,OK,73110,Preforeclosure,"ftm 10/25,warm,active,zeitblast",111000,,Single Family Residence,6621,20190830T00:00:00.000Z,76 Month,59000,No
+Nhung,Trinh,4125 Acoma Dr,Moore,OK,73160,"Preforeclosure,test","ftm 10/25,active,zeitblast,not interested",413000,,Single Family Residence,8668,20201113T00:00:00.000Z,61 Month,391500,No
+JOSE,ARCEO,1003 Ridgeway Dr,Yukon,OK,73099,"Preforeclosure,","ftm 10/25,active",185000,,Single Family Residence,,20231109T00:00:00.000Z,25 Month,185500,No
+Derek,Nix,11832 Nw 130th St,Piedmont,OK,73078,"Preforeclosure,,test","ftm 10/25,warm,active,zeitblast,not interested",204000,,Single Family Residence,,20140501T00:00:00.000Z,139 Month,128000,No
+DONIVAN,RHOTEN,15335 N Richland Rd,Piedmont,OK,73078,Preforeclosure,"ftm 10/25,active",213000,,Single Family Residence,43560,20170126T00:00:00.000Z,107 Month,150000,No
+Esther,Garas,112 E Cheyenne St,El Reno,OK,73036,"Preforeclosure,,test","ftm 10/25,warm,active,zeitblast,not interested",121000,,Single Family Residence,,20190329T00:00:00.000Z,81 Month,88000,No
+OSNIEL,ESPINOSA,11732 Krew Way,Yukon,OK,73099,"Preforeclosure,","ftm 10/25,cold,active",194000,,Single Family Residence,,20240207T00:00:00.000Z,22 Month,,No
+BRITTANIE,RANGEL,11516 Sw 12th St,Yukon,OK,73099,"Preforeclosure,,test","ftm 10/25,deceased,cold,active",228000,,Single Family Residence,,20240708T00:00:00.000Z,17 Month,222000,No
+ASHLEY,LOERA,12424 E Britton Rd,Jones,OK,73049,Preforeclosure,"ftm 10/25,cold,active",280000,,Single Family Residence,19471,20230420T00:00:00.000Z,32 Month,249000,No
+Beela,Mathew,2629 Cedar Tree Rd,Oklahoma City,OK,73120,"Preforeclosure,test","ftm 10/25,warm,active,zeitblast,not interested",183000,,Condominiums (Industrial),,20070315T00:00:00.000Z,225 Month,135000,No
+Jennifer,Fica,1912 Michael Dr,Edmond,OK,73013,"Preforeclosure,,Auction/Preforeclosure EDMOND FROM 1/25,test","ftm 10/25,cold,ftm 09/25,active,not interested",236000,,Single Family Residence,7231,20220708T00:00:00.000Z,41 Month,220000,No
+NATHANIEL,SANDERS SR,2017 Barryton Rd,Village,OK,73120,"Preforeclosure,","ftm 10/25,warm,ftm 09/25,active,zeitblast",204000,,Single Family Residence,7187,20150102T00:00:00.000Z,131 Month,124500,No
+CIERRA,NELSON,406 E Rose Dr,Midwest City,OK,73110,Preforeclosure,"ftm 10/25,cold,ftm 09/25,active",157000,,Single Family Residence,7971,20231213T00:00:00.000Z,24 Month,142000,No
+MICHELLE,DANNER,7221 Nw 46th St,Bethany,OK,73008,"Preforeclosure,","ftm 10/25,cold,ftm 09/25,active",122000,,Single Family Residence,7231,20221209T00:00:00.000Z,36 Month,105000,No
+Florence,Atchley,4829 Newport Dr,Del City,OK,73115,"Preforeclosure,test","ftm 10/25,warm,ftm 09/25,active,zeitblast,not interested",166000,,Single Family Residence,7449,20020807T00:00:00.000Z,280 Month,,No
+Rosa,Moreno,2117 N Roff Ave,Oklahoma City,OK,73107,"Preforeclosure,,test","ftm 10/25,warm,ftm 09/25,active,zeitblast,not interested",173000,,Single Family Residence,8189,20080815T00:00:00.000Z,208 Month,85000,No
+CORDNEY,LAPP,2949 Lakeside Dr,Village,OK,73120,"Preforeclosure,D4D,","ftm 10/25,warm,ftm 09/25,active,zeitblast",224000,,Single Family Residence,10367,20070627T00:00:00.000Z,222 Month,112500,No
+CATHY,HASENBECK,129 Se 1st St,Moore,OK,73160,"Preforeclosure,Foreclosure ( includes all stages ),Auctions","ftm 06/25,ftm 05/25,active,Auction 01/26,Auction date: 1/21/2026,disqualified,cold",149000,,Single Family Residence,7013,20240426T00:00:00.000Z,20 Month,146000,No
+RALPH,HAWKINS,6821 Nw 19th St,Bethany,OK,73008,"Preforeclosure,,test","ftm 11/25,warm,deceased,active,zeitblast",166000,,Single Family Residence,6970,20051005T00:00:00.000Z,242 Month,87500,No
+WILLIAM,BERRY,5600 N Donald Ave,Warr Acres,OK,73122,"Preforeclosure,,test","ftm 11/25,warm,deceased,active,zeitblast",104000,,Single Family Residence,6011,20050223T00:00:00.000Z,250 Month,53000,No
+BARBARA,HEDRICK,2108 Churchill Way,Village,OK,73120,"Probate ,Preforeclosure,Inherited - Probate,Subto Oppurtunities,Tax Default,Probate,,test","ftm 08/25,ftm 10/25,cold,deceased,ftm 07/25,active",129000,,Single Family Residence,5968,20201020T00:00:00.000Z,62 Month,,No
+DELLA,HILLERMAN,32348 Little River Rd,Tecumseh,OK,74873,"Probate ,Probate","ftm 11/25,zeitblast",273,,Rural/Agricultural-Vacant Land,871200,20100901T00:00:00.000Z,183 Month,,No
+Lora,Head,19375 Lisa Ln,Newalla,OK,74857,"Probate ,Probate","warm,ftm 11/25,zeitblast",221000,,Single Family Residence,86684,,,,No
+FLOYD,HOLMES,101 W Marshall Dr,Midwest City,OK,73110,Preforeclosure,"warm,ftm 11/25,active",165000,,Single Family Residence,12763,20130314T00:00:00.000Z,153 Month,90000,No
+CYNTHIA,NIX,8441 Nw 92nd St,Oklahoma City,OK,73132,Preforeclosure,"ftm 10/25,Pending,active",146000,,Single Family Residence,11718,,,,No
+ZACHARY,MORRIS,311 E Ercoupe Dr,Midwest City,OK,73110,Preforeclosure,"cold,ftm 10/25,active",155000,,Single Family Residence,7057,20220610T00:00:00.000Z,42 Month,131000,No
+DAVID,LAFAVE,4000 Nw 11th St,Oklahoma City,OK,73107,Preforeclosure,"ftm 10/25,warm,active,zeitblast",150000,,Single Family Residence,6752,20230427T00:00:00.000Z,32 Month,,No
+ASHLEA,AEBISCHER,3690 Cactus Dr,Newalla,OK,74857,Preforeclosure,"ftm 10/25,warm,active,zeitblast",218000,,Single Family Residence,93218,20050225T00:00:00.000Z,250 Month,76000,No
+YENDER,DELEON,4127 Nw Liberty St,Oklahoma City,OK,73107,Preforeclosure,"ftm 10/25,cold,active",158000,,Single Family Residence,8059,20140605T00:00:00.000Z,138 Month,94000,No
+FELIX,PRATTS,2333 Nw 161st Ter,Edmond,OK,73013,"Preforeclosure,Auction/Preforeclosure EDMOND FROM 1/25","ftm 10/25,active",237000,,Single Family Residence,7057,20201030T00:00:00.000Z,62 Month,173000,No
+JOSE,RANGEL,4249 Nw 18th St,Oklahoma City,OK,73107,Preforeclosure,"ftm 10/25,warm,active,zeitblast",149000,,Single Family Residence,6055,20180206T00:00:00.000Z,94 Month,,No
+LEROY,HOOKS,1604 Meyers Pl,Oklahoma City,OK,73111,"Preforeclosure,,test","ftm 10/25,deceased,warm,active,zeitblast",116000,,Single Family Residence,6882,20020204T00:00:00.000Z,286 Month,,No
+DIAS,WILLIAMS,9932 Railroad,Midwest City,OK,73130,Preforeclosure,"ftm 10/25,warm,active,zeitblast",184000,,Single Family Residence,6447,20070906T00:00:00.000Z,219 Month,99000,No
+ANDREA,TROTTER,1103 E 11th St,Shawnee,OK,74801,Preforeclosure,"ftm 10/25,Pending,warm,active",110000,,Single Family Residence,,20221219T00:00:00.000Z,36 Month,100000,No
+JAMES,DECKER,25 Antler Blvd,Mcloud,OK,74851,Preforeclosure,"ftm 10/25,cold,active",148000,,Single Family Residence,61420,20241120T00:00:00.000Z,13 Month,155000,Yes
+JACK,MEDLEY,3 Bobolink,Shawnee,OK,74804,"Preforeclosure,,test","ftm 10/25,deceased,warm,active",200000,,Single Family Residence,64033,20250227T00:00:00.000Z,10 Month,,No
+DOLLA,GARCIA,4605 S East Ave,Oklahoma City,OK,73129,"Preforeclosure,","ftm 10/12,ftm 10/25,active,zeitblast",106000,,Single Family Residence,9017,19830117T00:00:00.000Z,515 Month,,No
+KYLE,WOODRUFF,1613 Andover Ct,Village,OK,73120,"Preforeclosure,","ftm 10/12,ftm 10/25,active,zeitblast",210000,,Single Family Residence,6534,20211028T00:00:00.000Z,50 Month,134000,No
+TY,CRAIG,18809 Resto Ln,Edmond,OK,73012,"Preforeclosure,,Auction/Preforeclosure EDMOND FROM 1/25","ftm 10/12,ftm 10/25,active,zeitblast",250000,,Single Family Residence,7100,20141028T00:00:00.000Z,134 Month,162000,No
+LARITA,ROBINSON,625 Ne 85th St,Oklahoma City,OK,73114,"Preforeclosure,","ftm 10/12,ftm 10/25,active,zeitblast",195000,,Single Family Residence,8059,20211021T00:00:00.000Z,50 Month,155000,No
+DONALD,MCCOMBS,14306 N 73rd East Ave,Collinsville,OK,74021,"Auctions,Probate","disqualified,recalled ,Auction 11/25,auction date: 11/25/2025,Auction 01/26,Auction date: 1/20/2026,auction 01/26,auction date: 1/20/2026,zeitblast",239000,,Single Family Residence,7013,20211230T00:00:00.000Z,48 Month,198500,No
+JEREMY,SCHULTHEIS,3812 Nw 51st St,Oklahoma City,OK,73112,"Auctions,Probate,test","Auction 10/25,recalled ,warm,auction 10/25,auction date: 10/14/2025,not interested,zeitblast,Auction 02/26,Auction date: 2/3/2026,deceased",172000,,Single Family Residence,7449,20100601T00:00:00.000Z,187 Month,,No
+RACHEL,HOGG,500 N Kate Ave,Oklahoma City,OK,73117,"Auctions,Probate,Probate ,test","Auction 10/25,recalled ,warm,auction 10/25,auction date: 10/14/2025,ftm 10/24,not interested,Auction 02/26,Auction Date: 2/17/2026",182000,,Single Family Residence,6490,20250117T00:00:00.000Z,12 Month,,No
+MARY,BAXTER,1012 Hargis Ln,Moore,OK,73160,"Auctions,Probate,test",",cold,Auction 10/25,sold 2025,auction 10/25,auction date: 10/15/2025,not interested,Auction 02/26,Auction Date: 2/4/2026",159000,,Single Family Residence,6534,,,,No
+JAMES,CANFIELD,208 Tuscany Cir,Noble,OK,73068,"Auctions,Probate,Preforeclosure,Foreclosure ( includes all stages )","ftm 04/25,auction date: 11/19/2025,active,auction 11/25,zeitblast,Auction 01/26,Auction date: 1/7/2026,listed,cold",224000,,Single Family Residence,8364,20210831T00:00:00.000Z,52 Month,194000,No
+Rebecca,Noel,9901 Ne 7th St,Midwest City,OK,73130,"Auctions,Probate,Preforeclosure,Foreclosure ( includes all stages ),test","ftm 03/25,Auction 10/25,Auction 12/25,Auction date : 12/16/2025,active,warm,auction 12/25,auction date: 12/16/2025,zeitblast,not interested",132000,,Single Family Residence,6578,20170111T00:00:00.000Z,107 Month,,No
+CECELIA,WASHINGTON,307 S Louisa Ave,Shawnee,OK,74801,"Preforeclosure,,test","deceased,ftm 11/25,warm,ftm 08/25,active",94000,,Single Family Residence,,20090630T00:00:00.000Z,198 Month,,No
+ERIC,BARTLETT,101 Ne 11th St,Moore,OK,73160,"Preforeclosure,","ftm 11/25,warm,active,zeitblast",161000,,Single Family Residence,7841,20140523T00:00:00.000Z,139 Month,82500,No
+KATIE,MITCHELL,16575 E Rock Creek Rd,Norman,OK,73026,"Preforeclosure,","ftm 11/25,warm,ftm 10/25,active,zeitblast",190000,,Single Family Residence,152460,20090611T00:00:00.000Z,198 Month,100000,No
+MANUEL,ORTEGA,13309 Springcreek Dr,Oklahoma City,OK,73170,"Preforeclosure,","ftm 11/25,warm,ftm 10/25,active",227000,,Single Family Residence,7275,20200124T00:00:00.000Z,71 Month,155000,Yes
+KERRI,SHARPE,1013 Ne 24th St,Moore,OK,73160,"Preforeclosure,","ftm 11/25,warm,ftm 10/25,active,zeitblast",205000,,Single Family Residence,6534,,,,No
+ALFRED,ROBINSON,115 Bellaire Dr,Moore,OK,73160,"Preforeclosure,","ftm 11/25,warm,ftm 10/25,active",186000,,Single Family Residence,7449,20100416T00:00:00.000Z,188 Month,90000,No
+TONYA,WALKER,2515 Ne 15th St,Moore,OK,73160,"Preforeclosure,","ftm 11/25,warm,ftm 10/25,active",324000,,Single Family Residence,10454,20190906T00:00:00.000Z,75 Month,225000,No
+CLIFTON,HAYES,34 Wilkenson Dr,Norman,OK,73026,"Preforeclosure,","ftm 10/25,active,zeitblast",203000,,Mobile Home,71438,20070711T00:00:00.000Z,221 Month,,No
+ROBERTA,ROBINETT,8060 E Maguire Rd,Noble,OK,73068,"Preforeclosure,","ftm 11/25,warm,ftm 10/25,active,zeitblast",165000,,Single Family Residence,241758,20060607T00:00:00.000Z,234 Month,65000,No
+COLTON,TEDDER,2400 Queensbury Rd,Moore,OK,73160,"Preforeclosure,","ftm 11/25,cold,ftm 10/25,active",200000,,Single Family Residence,9278,20230130T00:00:00.000Z,35 Month,,No
+STONE,BURKE,1049 Sw 98th St,Oklahoma City,OK,73139,"Preforeclosure,","ftm 11/25,warm,ftm 10/25,active,zeitblast",170000,,Single Family Residence,6534,20080822T00:00:00.000Z,208 Month,79000,No
+JOEL,ANDERSON,1103 Nw 84th St,Oklahoma City,OK,73114,"D4D,Preforeclosure","ftm 11/25,warm,active,zeitblast",163000,,Single Family Residence,7013,20191228T00:00:00.000Z,72 Month,91500,No
+THOMAS,PERKINS,2236 Nw 15th St,Oklahoma City,OK,73107,"D4D,Preforeclosure","zeitblast,ftm 11/25,warm",195000,,Single Family Residence,7013,19980305T00:00:00.000Z,333 Month,202500,No
+NAOMI,HORNER,7449 Nw 6th Ter,Oklahoma City,OK,73127,"D4D,Preforeclosure","zeitblast,ftm 12/25",185000,,Single Family Residence,6795,19990831T00:00:00.000Z,317 Month,61500,No
+DENISE,GORDON,728 Ne 26th St,Oklahoma City,OK,73105,"D4D,Preforeclosure","zeitblast,ftm 12/25",142000,,Single Family Residence,7667,20000518T00:00:00.000Z,308 Month,37000,No
+ANGELICA,DANCY,213 Byrd Dr,Midwest City,OK,73110,"liens,,Liens","ftm 10/25,zeitblast",160000,,Single Family Residence,7928,20020927T00:00:00.000Z,279 Month,72000,No
+WILLIAM,HAYES,2241 Ne 22nd St,Oklahoma City,OK,73111,"liens,,Liens","ftm 10/25,zeitblast",110000,,Single Family Residence,6621,20211215T00:00:00.000Z,48 Month,75500,No
+KENDALL,PITTMAN,5525 S Dimple Dr,Oklahoma City,OK,73135,"liens,Liens","ftm 10/25,zeitblast",158000,,Single Family Residence,6926,20150319T00:00:00.000Z,129 Month,74667,No
+BETTY,FREEMAN,8904 E 133rd Pl,Bixby,OK,74008,"liens,Liens,Preforeclosure","ftm 05/25,zeitblast,ftm 11/25",232000,,Single Family Residence,7579,,,,No
+CHRISTOPHER,CUTTING,15900 State Highway 39,Lexington,OK,73051,"Divorce,Preforeclosure","ftm 09/25,ftm 08/25,zeitblast,ftm 11/25",237000,,Mobile Home,,,,,No
+LANDRY,MESCHBERGER,6621 S Chiles Rd,El Reno,OK,73036,"Divorce,Preforeclosure","ftm 04/25,ftm 11/25",152000,,Mobile Home,87120,20230202T00:00:00.000Z,34 Month,,No
+CHARLES,ERWIN,207 W Michael Dr,Midwest City,OK,73110,"Divorce,Preforeclosure","ftm 06/25,ftm 11/25,warm,active,zeitblast",165000,,Single Family Residence,7187,20180117T00:00:00.000Z,95 Month,,No
+MICHAEL,COX,4600 Cliff Rose Dr,Oklahoma City,OK,73162,"Divorce,Preforeclosure","ftm 07/25,ftm 12/25",214000,,Single Family Residence,4661,20120614T00:00:00.000Z,163 Month,,No
+JESUS,HERRERA,1520 Sw 30th St,Oklahoma City,OK,73119,Evictions,ftm 10/25,63000,,Single Family Residence,6490,20140514T00:00:00.000Z,139 Month,40000,No
+LUIS,SANROMAN,2717 Sw 31st St,Oklahoma City,OK,73119,Evictions,ftm 10/25,89000,,Single Family Residence,7013,20230818T00:00:00.000Z,28 Month,,No
+ROSEMARIE,PELFREY,825 Fontana Ln,Del City,OK,73115,Evictions,ftm 10/25,154000,,Single Family Residence,6490,20180623T00:00:00.000Z,90 Month,,No
+ROSEMARIE,PELFREY,323 Se 18th St,Oklahoma City,OK,73129,"Evictions,",ftm 10/25,103000,,Single Family Residence,5619,20100430T00:00:00.000Z,188 Month,10000,No
+FLOYD,CROSS,5301 Nw 45th St,Warr Acres,OK,73122,"Evictions,,test","deceased,ftm 10/25",147000,,Single Family Residence,8930,,,,No
+TRUST,RONAMAN,2608 N Kate Ave,Oklahoma City,OK,73111,Evictions,ftm 10/25,157000,,"Duplex (2 Units, Any Combination)",6011,20050922T00:00:00.000Z,243 Month,,No
+OKTAHA PROPERTIES LLC,,1220 Nw 101st St,Oklahoma City,OK,73114,Evictions,"ftm 10/25,warm,ftm 09/25",144000,,Single Family Residence,8494,20040124T00:00:00.000Z,263 Month,,No
+ELMER PROPERTIES LLC,,1432 Alan Ln,Midwest City,OK,73130,Evictions,"ftm 10/25,warm,ftm 09/25",104000,,Single Family Residence,7318,20080213T00:00:00.000Z,214 Month,31000,No
+FUTURE HOPE INVESTMENTS LLC,,1909 Nw 8th St,Oklahoma City,OK,73106,Evictions,"ftm 10/25,warm,ftm 09/25",136000,,Single Family Residence,6490,20251008T00:00:00.000Z,2 Month,65000,No
+KINNEY ENTERPRISES 16 LLC,,3817 Sw 41st St,Oklahoma City,OK,73119,Evictions,"ftm 10/25,warm,ftm 09/25",114000,,Single Family Residence,6011,20231128T00:00:00.000Z,25 Month,60000,No
+QUINTON PROPERTIES LLC,,10208 Caton Pl,Midwest City,OK,73130,Evictions,"ftm 10/25,warm,ftm 09/25",150000,,Single Family Residence,6186,20040131T00:00:00.000Z,263 Month,,No
+PRIME OKC PROPERTIES LLC,,107 W Mimosa Dr,Midwest City,OK,73110,Evictions,"ftm 10/25,warm,disqualified,ftm 09/25",137000,,Single Family Residence,6795,20170127T00:00:00.000Z,107 Month,39600,No
+SELECT SOLUTIONS LLC,,4704 Cinderella Dr,Oklahoma City,OK,73129,Evictions,"ftm 10/25,warm,ftm 09/25",131000,,Single Family Residence,6882,,,23000,No
+J MARTIN REAL PROPERTY,,231 Windsor Way,Midwest City,OK,73110,Evictions,"ftm 10/25,warm,ftm 09/25",109000,,"Duplex (2 Units, Any Combination)",4269,20050127T00:00:00.000Z,251 Month,65000,No
+SELECT SOLUTIONS LLC,,245 Nw 120th St,Oklahoma City,OK,73114,Evictions,"ftm 10/25,warm,ftm 09/25",83000,,Single Family Residence,7013,20071101T00:00:00.000Z,217 Month,28000,No
+HNA ENTERPRISES LLC,,3232 Pioneer St,Oklahoma City,OK,73107,Evictions,"ftm 10/25,warm,ftm 09/25",128000,,Single Family Residence,7013,20210504T00:00:00.000Z,55 Month,,No
+ROYAL PROPERTY SOLUTIONS LLC,,3600 N Laird Ave,Oklahoma City,OK,73105,Evictions,"ftm 10/25,disqualified,warm,ftm 09/25",116000,,Single Family Residence,9453,20220124T00:00:00.000Z,47 Month,,No
+HNA ENTERPRISES LLC,,2216 Ne 24th St,Oklahoma City,OK,73111,Evictions,"ftm 10/25,warm,ftm 09/25",99000,,Single Family Residence,6708,20130611T00:00:00.000Z,150 Month,7200,No
+SHASHONE ENTERPRISE LLC,,717 Se 27th St,Oklahoma City,OK,73129,Evictions,"ftm 10/25,warm,ftm 09/25",91000,,Single Family Residence,7492,20130506T00:00:00.000Z,151 Month,,No
+LEROY,KIRK,809 Ne 25th St,Oklahoma City,OK,73105,"Evictions,D4D","ftm 10/25,warm,zeitblast",277000,,Single Family Residence,8102,20060602T00:00:00.000Z,234 Month,,No
+RACHEL,REFUERZO,3105 Se 95th St,Moore,OK,73160,"Preforeclosure,","ftm 10/25,warm,active,zeitblast",225000,,Single Family Residence,7318,20190517T00:00:00.000Z,79 Month,151000,No
+STEPHEN,MESSER,3233 Sw 160th St,Oklahoma City,OK,73170,"Preforeclosure,","ftm 10/25,warm,active,zeitblast",280000,,Single Family Residence,217800,20180816T00:00:00.000Z,88 Month,134000,No
+TIA,GOODE,10636 Sw 30th St,Yukon,OK,73099,"Preforeclosure,","ftm 10/25,warm,active",229000,,Single Family Residence,,20181019T00:00:00.000Z,86 Month,147000,No
+KELLY,LEVINE,3204 Nw 22nd St,Oklahoma City,OK,73107,"Preforeclosure,","ftm 10/25,cold,active",258000,,Single Family Residence,7492,20210916T00:00:00.000Z,51 Month,235000,No
+DOMINICK,LEWIS,2212 Nw 37th St,Oklahoma City,OK,73112,"Preforeclosure,,Liens","ftm 10/25,cold,active,ftm 12/24",142000,,Single Family Residence,7492,20210322T00:00:00.000Z,57 Month,110000,No
+ANTHONY,BOBELU,641 Redstone Ave,Edmond,OK,73013,"Preforeclosure,,Auction/Preforeclosure EDMOND FROM 1/25","ftm 10/25,warm,active,zeitblast",211000,,Single Family Residence,6839,20141230T00:00:00.000Z,132 Month,,No
+MANUEL,GONZALES,28 Se 45th St,Oklahoma City,OK,73129,Preforeclosure,"ftm 10/25,active,zeitblast",167000,,Single Family Residence,7492,20050404T00:00:00.000Z,248 Month,,No
+CHRISTOPHER,DOYLE,4808 Gina Pl,Del City,OK,73115,"Preforeclosure,","ftm 10/25,cold,disqualified,active",169000,,Single Family Residence,7797,20230201T00:00:00.000Z,34 Month,146500,No
+MICHAEL,DUFFINEY,21875 Homesteaders Pl,Edmond,OK,73012,"Preforeclosure,,Auction/Preforeclosure EDMOND FROM 1/25","ftm 10/25,warm,active",236000,,Single Family Residence,6229,20030227T00:00:00.000Z,274 Month,111500,No
+WARDICE,WHITE,2832 Sw 46th Pl,Oklahoma City,OK,73119,"Preforeclosure,,absentee","ftm 10/25,warm,ftm 09/25,active,zeitblast,enzo dialer ",122000,,Single Family Residence,6229,20210105T00:00:00.000Z,59 Month,32000,No
+MONCEIS,MONCLOVA JR,4737 Trina Dr,Del City,OK,73115,"Preforeclosure,","ftm 10/25,cold,disqualified,ftm 09/25,active",159000,,Single Family Residence,7187,20230919T00:00:00.000Z,27 Month,145000,No
+STEPHEN,CLARK,3436 Nw 19th St,Oklahoma City,OK,73107,Preforeclosure,"ftm 10/25,warm,active,zeitblast",271000,,Single Family Residence,7492,20181130T00:00:00.000Z,85 Month,179000,No
+CORNEL,SOLIS,537 W Wallace St,Shawnee,OK,74801,Preforeclosure,"ftm 02/25,non-active,zeitblast,ftm 12/25",104000,,Single Family Residence,,20110817T00:00:00.000Z,173 Month,55000,No
+LATRICIA,PRINCE,4601 Woodland Park Ter,Spencer,OK,73084,"Preforeclosure,Auctions","ftm 01/25,active,zeitblast,Auction 02/26,Auction date: 2/3/2026,warm",134000,,Single Family Residence,19602,20130306T00:00:00.000Z,154 Month,45000,No
+ADOLFO,COLUNGA,117 E Himes St,Norman,OK,73069,Preforeclosure,"ftm 01/25,non-active,ftm 12/25",140000,,Single Family Residence,6098,20070125T00:00:00.000Z,228 Month,,No
+EVERETT,BAYNE,1637 Ne 35th St,Moore,OK,73160,"Preforeclosure,Foreclosure ( includes all stages ),Auctions","ftm 04/25,active,zeitblast,Auction 01/26,Auction date: 1/7/2026,recalled ,warm",450000,,Single Family Residence,7318,20220422T00:00:00.000Z,44 Month,402500,No
+AMANDA,THOMAS,8804 Sw 44th Ter,Oklahoma City,OK,73179,"Preforeclosure,Foreclosure ( includes all stages )","ftm 04/25,ftm 03/25,non-active,zeitblast,ftm 12/25",258000,,Single Family Residence,7187,20230403T00:00:00.000Z,33 Month,261000,No
+TONY,DO,3912 Catalina Ln,Moore,OK,73160,"Preforeclosure,Foreclosure ( includes all stages )","ftm 05/25,active,ftm 12/25",574000,,Residential - Vacant Land,9278,20240719T00:00:00.000Z,18 Month,544000,No
+GARY,MCCALLIE,1001 Sw 50th St,Oklahoma City,OK,73109,"Preforeclosure,Foreclosure ( includes all stages ),Auctions","ftm 05/25,active,Auction 02/26,Auction Date: 2/17/2026",89000,,Single Family Residence,7492,20070108T00:00:00.000Z,228 Month,35000,No
+DALLAS,WILLIAMS,1401 Ne 1st St,Moore,OK,73160,"Preforeclosure,Foreclosure ( includes all stages ),Auctions","ftm 05/25,active,Auction 01/26,Auction date: 1/7/2026,not interested,warm",261000,,Single Family Residence,8276,20240524T00:00:00.000Z,20 Month,259000,No
+MATTHEW,ROGERS,105 Stonewood Dr,Noble,OK,73068,"Preforeclosure,Bulk List,Foreclosure ( includes all stages ),Auctions","ftm 05/25,active,Auction 02/26,Auction Date: 2/4/2026",148000,,Single Family Residence,9583,20180717T00:00:00.000Z,89 Month,115000,No
+AARON,GRAHAM,9800 Lancet Ln,Village,OK,73120,"Preforeclosure,Foreclosure ( includes all stages ),","ftm 06/25,active,zeitblast,ftm 01/26,warm",243000,,Single Family Residence,7536,20211004T00:00:00.000Z,51 Month,,No
+REBECCA,HART,104 Hawk Springs Dr,Mcloud,OK,74851,"Probate ,,Probate",ftm 10/25,64000,,Mobile Home,,20250816T00:00:00.000Z,4 Month,,No
+Sharon,Anderson,2028 Ne 13th St,Oklahoma City,OK,73117,"Probate ,,Probate","ftm 10/25,zeitblast",104000,,Single Family Residence,5184,20190802T00:00:00.000Z,76 Month,,No
+Cirila,Olivas De Herrera,2916 Sw 54th St,Oklahoma City,OK,73119,"Probate ,,Probate","ftm 10/25,warm,zeitblast",128000,,Single Family Residence,7144,20111010T00:00:00.000Z,170 Month,,No
+Julia,Dean,8005 S Youngs Blvd,Oklahoma City,OK,73159,"Probate ,,Probate","ftm 10/25,warm,zeitblast",166000,,Single Family Residence,8407,20040310T00:00:00.000Z,261 Month,85000,No
+John,Ingle,3809 Vick Cir,Del City,OK,73115,"Probate ,,Probate","ftm 10/25,zeitblast",139000,,Single Family Residence,7797,,,,No
+Starlene,Coulter,1805 N Kaye Dr,Oklahoma City,OK,73141,"Probate ,,Probate","ftm 10/25,zeitblast",190000,,Single Family Residence,6055,20080124T00:00:00.000Z,215 Month,78000,No
+JERRY,CHRISTOPHER,2712 Nw 195th St,Edmond,OK,73012,"Probate ,,Probate,Auction/Preforeclosure EDMOND FROM 1/25,Preforeclosure","ftm 10/25,ftm 11/25",298000,,Single Family Residence,7710,20210730T00:00:00.000Z,53 Month,241000,Yes
+Angela,Rhodes,5414 S Land Ave,Oklahoma City,OK,73119,"Probate ,absentee","ftm 10/25,enzo dialer ,zeitblast",135000,,Single Family Residence,7579,20091101T00:00:00.000Z,193 Month,,No
+Krystee,Lawson,8617 N Anderson Rd,Jones,OK,73049,"Probate ,Probate","ftm 10/25,zeitblast",132000,,Single Family Residence,28793,,,,No
+Paula,Prevatt,3509 Mount Pleasant Dr,Midwest City,OK,73110,"Probate ,,Probate","ftm 10/25,zeitblast",154000,,Single Family Residence,12415,20040315T00:00:00.000Z,261 Month,71500,No
+William,Graves,218 S 60th St,Noble,OK,73068,"Probate ,,Probate","ftm 10/25,warm,zeitblast",177000,,Single Family Residence,108900,20170907T00:00:00.000Z,99 Month,50000,No
+CAROL,INGERSOLL,1101 E 181st St,Skiatook,OK,74070,"Probate ,,Probate","ftm 10/25,warm",241000,,Single Family Residence,43560,20240620T00:00:00.000Z,18 Month,,No
+LORI,WILSON,4004 Kim Dr,Del City,OK,73115,"Probate ,,Inherited - Probate,Probate,test,Preforeclosure","ftm 10/25,deceased,zeitblast,ftm 12/25",172000,,Single Family Residence,6970,20171023T00:00:00.000Z,99 Month,100000,No
+Ruby,Winegardner,14145 N Stonetree Cir,Luther,OK,73054,"Probate ,,Probate","ftm 10/25,warm,ftm 09/25,zeitblast",191000,,Single Family Residence,112820,20080226T00:00:00.000Z,214 Month,,No
+Russell,Kuteman,16100 Wind Dr,Edmond,OK,73013,"Probate ,,Probate,Auction/Preforeclosure EDMOND FROM 1/25","ftm 10/25,ftm 09/25,zeitblast",235000,,Single Family Residence,7187,20050630T00:00:00.000Z,246 Month,136000,No
+EDITH,WILLIS,5317 N Terry Ave,Oklahoma City,OK,73111,"Probate ,,test,Preforeclosure","deceased,ftm 09/25,zeitblast,ftm 11/25",161000,,Single Family Residence,9714,20160229T00:00:00.000Z,118 Month,,No
+KELMITH,FREEMAN,1151 Nw 92nd St,Oklahoma City,OK,73114,"Probate ,Evictions,D4D,Empty nesters,Inherited - Probate,,Probate,test","ftm 06/24,ftm 10/25,deceased,zeitblast",139000,,Single Family Residence,7013,,,,No
+CHARLES,PRICE,8407 Ne 26th St,Spencer,OK,73084,"Probate ,Inherited - Probate,Preforeclosure","ftm 08/25,ftm 11/25,cold",179000,,Single Family Residence,67082,,,,No
+DAPHNE,POINSETT,1910 Sunflower Rd,Piedmont,OK,73078,"Probate ,Inherited - Probate,Land,test","ftm 04/25,ftm 03/25,not interested,zeitblast,ftm 12/25",147,,Rural/Agricultural-Vacant Land,653836,20220909T00:00:00.000Z,40 Month,,No
+CARMELO,URBINA,100 Se 55th St,Oklahoma City,OK,73129,Preforeclosure,"ftm 12/24,non-active,zeitblast,ftm 11/25,warm",146000,,Single Family Residence,8668,2009-12-03,192 Month,75000,No
+TREVIN,LOKEN,1801 Nw 41st St,Oklahoma City,OK,73118,"Preforeclosure,","ftm 10/25,active,zeitblast",207000,,Single Family Residence,6490,2019-05-02,79 Month,140000,No
+ERIK,WEIG,4776 Crest Pl,Oklahoma City,OK,73117,Preforeclosure,"ftm 11/25,warm,active,zeitblast",170000,,Single Family Residence,6447,2019-03-11,81 Month,,No
+LOAN,NGUYEN,2820 Sw Meadow Cliff Dr,Oklahoma City,OK,73159,"Preforeclosure,Evictions","ftm 10/12,ftm 10/25,active,ftm 07/25,zeitblast",148000,,Single Family Residence,7318,2021-07-02,53 Month,,No
+BARBARA,ROBERTS,8432 Nw 92nd St,Oklahoma City,OK,73132,"Preforeclosure,Auctions","ftm 09/25,active,Auction 02/26,Auction Date: 2/17/2026",160000,,Single Family Residence,7144,2024-03-20,22 Month,,No
+ELIJAH,MURDOCK,5 Sw 64th Ter,Oklahoma City,OK,73139,"Preforeclosure,","ftm 10/25,active,zeitblast",182000,,Single Family Residence,7144,2023-07-25,29 Month,184000,No
+SONIA,MARTINEZ,1002 Nw 35th St,Oklahoma City,OK,73118,Preforeclosure,"ftm 10/12,ftm 10/25,active,zeitblast",214000,,Single Family Residence,7013,2022-04-01,44 Month,230000,No

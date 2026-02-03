@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 245, 245, 245;
+  --background-end-rgb: 255, 255, 255;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 disabled:bg-blue-300;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 hover:bg-gray-300;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-md p-6;
+  }
+
+  .input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+
+  .select {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg bg-white focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  /* Lead type badges matching Road Warrior colors */
+  .badge-auction {
+    @apply bg-red-100 text-red-800;
+  }
+
+  .badge-preforeclosure {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+
+  .badge-other {
+    @apply bg-orange-100 text-orange-800;
+  }
+
+  /* Legacy aliases */
+  .badge-foreclosure {
+    @apply bg-red-100 text-red-800;
+  }
+
+  .badge-equity {
+    @apply bg-green-100 text-green-800;
+  }
+}
+
+/* Table styles */
+.results-table {
+  @apply w-full text-sm;
+}
+
+.results-table th {
+  @apply px-4 py-3 text-left font-semibold text-gray-700 bg-gray-50 border-b sticky top-0;
+}
+
+.results-table td {
+  @apply px-4 py-3 border-b border-gray-100;
+}
+
+.results-table tr:hover td {
+  @apply bg-blue-50;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded hover:bg-gray-400;
+}
