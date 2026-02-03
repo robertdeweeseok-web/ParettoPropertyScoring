@@ -1,5 +1,5 @@
 """
-FastAPI application entry point.
+FastAPI application entry point for Paretto Property Scoring.
 """
 
 from contextlib import asynccontextmanager
