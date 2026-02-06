@@ -40,6 +40,9 @@ export interface SummaryStats {
     max: number;
   };
   territory_counts: Record<number, number>;
+  territory_cities: Record<number, string[]>;
+  duplicates_removed: number;
+  available_routes: string[];
 }
 
 export interface ScoreResponse {
@@ -78,6 +81,7 @@ export interface ScoredLead {
 export interface FilterOptions {
   territories?: number[];
   lead_types?: string[];
+  routes?: string[];
   top_n?: number;
   top_percent?: number;
   max_per_territory?: number;

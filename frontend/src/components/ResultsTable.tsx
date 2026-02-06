@@ -18,17 +18,42 @@ interface ResultsTableProps {
 }
 
 // Format date as M/D (e.g., "2/4")
+// IMPORTANT: ISO date strings like "2025-10-01" are parsed as UTC by new Date(),
+// but getMonth()/getDate() use local time, causing off-by-one errors in US timezones.
+// We parse the date components directly to avoid timezone issues.
 function formatDateShort(dateValue: string | Date | null | undefined): string {
   if (!dateValue) return '';
-  const date = typeof dateValue === 'string' ? new Date(dateValue) : dateValue;
+  if (typeof dateValue === 'string') {
+    // Parse date string directly to avoid timezone conversion issues
+    // Handle ISO format "YYYY-MM-DD" or "YYYY-MM-DDT..."
+    const match = dateValue.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+    if (match) {
+      const month = parseInt(match[2], 10);
+      const day = parseInt(match[3], 10);
+      return `${month}/${day}`;
+    }
+    // Handle M/D/YYYY format
+    const match2 = dateValue.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);
+    if (match2) {
+      return `${parseInt(match2[1], 10)}/${parseInt(match2[2], 10)}`;
+    }
+    // Fallback: try Date object with timezone-safe approach
+    const parts = dateValue.split('T')[0].split('-');
+    if (parts.length === 3) {
+      return `${parseInt(parts[1], 10)}/${parseInt(parts[2], 10)}`;
+    }
+    return '';
+  }
+  const date = dateValue;
   if (isNaN(date.getTime())) return '';
   return `${date.getMonth() + 1}/${date.getDate()}`;
 }
 
-// Get lead type letter (A = Auction, F = Foreclosure, O = Other)
+// Get lead type letter (A = Auction, F = Foreclosure, P = Probate, O = Other)
 function getLeadTypeLetter(leadType: string): string {
   if (leadType === 'AUCTION') return 'A';
   if (leadType === 'PREFORECLOSURE') return 'F';
+  if (leadType === 'PROBATE') return 'P';
   return 'O';
 }
 

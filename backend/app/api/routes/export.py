@@ -10,7 +10,7 @@ from app.models.schemas import ExportRequest, FilterRequest
 from app.utils.csv_handler import to_csv
 from app.utils.roadwarrior_export import export_roadwarrior_csv, export_roadwarrior_xlsx
 
-from .scoring import apply_filters, get_scored_df
+from .scoring import apply_filters, get_scored_df, scored_results
 
 router = APIRouter()
 
@@ -29,8 +29,9 @@ async def export_results(request: ExportRequest):
         raise HTTPException(status_code=404, detail="Scored results not found. Please score the data first.")
 
     # Apply filters if provided
+    config = scored_results.get(request.file_id, {}).get("config")
     if request.filters:
-        filtered_df = apply_filters(scored_df, request.filters)
+        filtered_df = apply_filters(scored_df, request.filters, config)
     else:
         filtered_df = scored_df
 
@@ -115,8 +116,9 @@ async def export_roadwarrior(request: ExportRequest):
         raise HTTPException(status_code=404, detail="Scored results not found. Please score the data first.")
 
     # Apply filters if provided
+    config = scored_results.get(request.file_id, {}).get("config")
     if request.filters:
-        filtered_df = apply_filters(scored_df, request.filters)
+        filtered_df = apply_filters(scored_df, request.filters, config)
     else:
         filtered_df = scored_df
 

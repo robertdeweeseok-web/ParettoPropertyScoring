@@ -113,14 +113,24 @@ def normalize_dataframe(
                         # Values appear to be in thousands, multiply by 1000
                         result[col] = result[col] * 1000
 
-    # Parse auction dates from tag_id if auction_date is not set
+    # Parse auction dates from tag_id
+    # IMPORTANT: tag_id is the source of truth for auction dates in RESimpli data.
+    # When tag_id has data for a row, the tag ALWAYS takes priority over the
+    # auction_date column because the auction_date column may contain incorrect
+    # or unrelated dates (e.g. a column that was fuzzy-matched incorrectly).
     if "tag_id" in result.columns:
         for idx, row in result.iterrows():
-            # If no auction_date but has tag_id, try to parse from tag
-            if pd.isna(row.get("auction_date")) and pd.notna(row.get("tag_id")):
-                parsed_date = parse_auction_date_from_tag(row["tag_id"])
+            tag_val = row.get("tag_id")
+            if pd.notna(tag_val) and str(tag_val).strip():
+                parsed_date = parse_auction_date_from_tag(tag_val)
                 if parsed_date:
+                    # Tag-parsed date overrides any existing auction_date
                     result.at[idx, "auction_date"] = parsed_date
+                else:
+                    # tag_id has data but NO auction date pattern in it.
+                    # Clear any auction_date from the mapped column since the
+                    # tag is the source of truth for this row.
+                    result.at[idx, "auction_date"] = None
 
     # Parse ownership duration from "X Month" format
     if "ownership_years" in result.columns:

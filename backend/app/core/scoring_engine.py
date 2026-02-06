@@ -21,14 +21,15 @@ def classify_lead_type(row: pd.Series) -> str:
     Priority:
     1. If list_id contains "auction" (case-insensitive) => AUCTION
     2. If list_id contains "preforeclosure" or "foreclosure" => PREFORECLOSURE
-    3. Fall back to date-based detection
-    4. Everything else => OTHER (Probate, Equity, etc.)
+    3. If list_id contains "probate" => PROBATE
+    4. Fall back to date-based detection
+    5. Everything else => OTHER (Equity, etc.)
 
     Args:
         row: DataFrame row with list_id, auction_date, preforeclosure_date
 
     Returns:
-        'AUCTION', 'PREFORECLOSURE', or 'OTHER'
+        'AUCTION', 'PREFORECLOSURE', 'PROBATE', or 'OTHER'
     """
     # First check list_id column (from RESimpli's ListId)
     list_id = row.get("list_id", "")
@@ -39,6 +40,8 @@ def classify_lead_type(row: pd.Series) -> str:
             return "AUCTION"
         elif "preforeclosure" in list_id_lower or "foreclosure" in list_id_lower:
             return "PREFORECLOSURE"
+        elif "probate" in list_id_lower:
+            return "PROBATE"
 
     # Fall back to date-based detection
     if pd.notna(row.get("auction_date")):
@@ -46,7 +49,7 @@ def classify_lead_type(row: pd.Series) -> str:
     elif pd.notna(row.get("preforeclosure_date")):
         return "PREFORECLOSURE"
 
-    # Everything else (Probate, Equity, unknown)
+    # Everything else (Equity, unknown)
     return "OTHER"
 
 
@@ -276,7 +279,8 @@ def score_row(
     # Territory assignment
     city = row.get("city", "")
     address = row.get("address", "")
-    territory_priority = assign_territory(city, address, config)
+    zip_code = row.get("zip_code", None)
+    territory_priority = assign_territory(city, address, config, zip_code=zip_code)
     location_pts = get_location_points(territory_priority, config)
 
     # Lead type classification
@@ -434,9 +438,34 @@ def get_summary_stats(df: pd.DataFrame) -> dict:
         .to_dict()
     )
 
+    # Collect actual city names per territory from the data
+    # For Oklahoma City, append direction (SW/NW/NE) to distinguish territories
+    territory_cities: dict = {}
+    if "city" in df.columns:
+        for priority, group in df.groupby("Territory_Priority"):
+            cities = set()
+            for _, row in group.iterrows():
+                city = str(row.get("city", "")).strip().title()
+                if not city:
+                    continue
+                if city.lower() == "oklahoma city" and "address" in df.columns:
+                    addr = str(row.get("address", "")).upper()
+                    if int(priority) == 1:
+                        cities.add("SW Oklahoma City")
+                    elif int(priority) == 16 and "NE" in addr:
+                        cities.add("NE Oklahoma City")
+                    elif int(priority) == 3:
+                        cities.add("NW Oklahoma City")
+                    else:
+                        cities.add(city)
+                else:
+                    cities.add(city)
+            territory_cities[int(priority)] = sorted(c for c in cities if c)
+
     return {
         "total_rows": total_rows,
         "lead_type_counts": lead_type_counts,
         "score_stats": score_stats,
         "territory_counts": territory_counts,
+        "territory_cities": territory_cities,
     }

@@ -60,13 +60,18 @@ def parse_date(value: Any) -> Optional[date]:
             except ValueError:
                 continue
 
-        # Try pandas parsing as fallback
-        try:
-            parsed = pd.to_datetime(value, errors="coerce")
-            if pd.notna(parsed):
-                return parsed.date()
-        except Exception:
-            pass
+        # Try pandas parsing as fallback, but only for strings that look
+        # like they contain a full date (have at least a year component).
+        # This prevents ambiguous strings like "6/30" from being parsed
+        # as June 30 of the current year.
+        import re
+        if re.search(r'\d{4}|\d{1,2}[/\-]\d{1,2}[/\-]\d{2,4}', value):
+            try:
+                parsed = pd.to_datetime(value, errors="coerce")
+                if pd.notna(parsed):
+                    return parsed.date()
+            except Exception:
+                pass
 
     return None
 

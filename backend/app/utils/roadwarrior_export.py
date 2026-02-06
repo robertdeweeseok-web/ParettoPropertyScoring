@@ -5,7 +5,7 @@ Converts scored leads to Road Warrior CSV format.
 """
 
 import re
-from datetime import date
+from datetime import date, datetime
 from typing import Any, Optional, Tuple
 
 import pandas as pd
@@ -46,17 +46,19 @@ def get_lead_type_letter(lead_type: str) -> str:
     Get single letter code for lead type.
 
     Args:
-        lead_type: 'AUCTION', 'PREFORECLOSURE', or 'OTHER'
+        lead_type: 'AUCTION', 'PREFORECLOSURE', 'PROBATE', or 'OTHER'
 
     Returns:
-        'A', 'F', or 'O'
+        'A', 'F', 'P', or 'O'
     """
     if lead_type == "AUCTION":
         return "A"
     elif lead_type == "PREFORECLOSURE":
         return "F"
+    elif lead_type == "PROBATE":
+        return "P"
     else:
-        return "O"  # Other (Probate, Equity, etc.)
+        return "O"  # Other (Equity, etc.)
 
 
 def get_lead_color(lead_type: str) -> str:
@@ -148,21 +150,25 @@ def convert_to_roadwarrior(df: pd.DataFrame) -> pd.DataFrame:
     rows = []
 
     for _, row in df.iterrows():
-        # Split address
-        address = row.get("address", "")
-        house_number, street_name = split_address(address)
-
         # Get lead info
         lead_type = row.get("Lead_Type", "OTHER")
         knock_score = int(row.get("Knock_Score", 0))
         first_name = row.get("first_name", "")
 
-        # Get auction date (could be from auction_date column or parsed from tag)
-        auction_date = row.get("auction_date")
-        if auction_date and pd.notna(auction_date):
-            if isinstance(auction_date, str):
-                from .date_parser import parse_date
-                auction_date = parse_date(auction_date)
+        # Get auction date - only use for AUCTION leads
+        # The auction_date should already be properly set from tag_id parsing
+        # in normalize_dataframe. Only show date if it's actually present.
+        auction_date = None
+        if lead_type == "AUCTION":
+            raw_date = row.get("auction_date")
+            if raw_date is not None and pd.notna(raw_date):
+                if isinstance(raw_date, datetime):
+                    auction_date = raw_date.date()
+                elif isinstance(raw_date, date):
+                    auction_date = raw_date
+                elif isinstance(raw_date, str) and raw_date.strip():
+                    from .date_parser import parse_date
+                    auction_date = parse_date(raw_date)
 
         # Format name field
         name = format_name_field(lead_type, knock_score, first_name, auction_date)
@@ -176,9 +182,33 @@ def convert_to_roadwarrior(df: pd.DataFrame) -> pd.DataFrame:
                 return ""
             return str(val).replace(",", " ").strip()
 
-        city = clean_field(row.get("city", ""))
-        state = clean_field(row.get("state", "OK"))
-        zip_code = clean_field(row.get("zip_code", ""))
+        # Use MAILING address for Road Warrior address fields (where to go knock)
+        # Fall back to property address if mailing address is not available
+        mailing_addr = row.get("mailing_address", "")
+        if not mailing_addr or pd.isna(mailing_addr) or not str(mailing_addr).strip():
+            mailing_addr = row.get("address", "")
+        house_number, street_name = split_address(mailing_addr)
+
+        # Use mailing city/state/zip, fall back to property city/state/zip
+        mailing_city = row.get("mailing_city", "")
+        if not mailing_city or pd.isna(mailing_city) or not str(mailing_city).strip():
+            mailing_city = row.get("city", "")
+        city = clean_field(mailing_city)
+
+        mailing_state = row.get("mailing_state", "")
+        if not mailing_state or pd.isna(mailing_state) or not str(mailing_state).strip():
+            mailing_state = row.get("state", "OK")
+        state = clean_field(mailing_state)
+
+        mailing_zip = row.get("mailing_zip", "")
+        if not mailing_zip or pd.isna(mailing_zip) or not str(mailing_zip).strip():
+            mailing_zip = row.get("zip_code", "")
+        zip_code = clean_field(mailing_zip)
+
+        # Property address goes in Note field (so you know which property it is)
+        property_address = clean_field(row.get("address", ""))
+        property_city = clean_field(row.get("city", ""))
+        note = f"Property: {property_address} {property_city}".strip() if property_address else ""
 
         # Skip rows with obviously bad data
         if len(city) < 3 or len(state) != 2:
@@ -199,7 +229,7 @@ def convert_to_roadwarrior(df: pd.DataFrame) -> pd.DataFrame:
             "Country": "US",
             "Color": color,
             "Phone": "",
-            "Note": "",
+            "Note": note,
             "Latitude": "",
             "Longitude": "",
             "Visit Time": "",

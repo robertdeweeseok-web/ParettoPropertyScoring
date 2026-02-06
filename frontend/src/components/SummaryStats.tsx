@@ -7,26 +7,8 @@ interface SummaryStatsProps {
   summary: SummaryStatsType;
 }
 
-const TERRITORY_NAMES: Record<number, string> = {
-  1: 'SW OKC',
-  2: 'Moore',
-  3: 'NW OKC',
-  4: 'Midwest City',
-  5: 'Del City',
-  6: 'Newalla',
-  7: 'Choctaw',
-  8: 'Edmond',
-  9: 'Mustang',
-  10: 'Norman',
-  11: 'El Reno',
-  12: 'Noble',
-  13: 'Shawnee',
-  14: 'Spencer',
-  16: 'Other',
-};
-
 export default function SummaryStats({ summary }: SummaryStatsProps) {
-  const { total_rows, lead_type_counts, score_stats, territory_counts } = summary;
+  const { total_rows, lead_type_counts, score_stats, territory_counts, territory_cities, duplicates_removed } = summary;
 
   // Sort territories by count
   const sortedTerritories = Object.entries(territory_counts)
@@ -44,6 +26,9 @@ export default function SummaryStats({ summary }: SummaryStatsProps) {
           <div>
             <p className="text-sm text-gray-600">Total Leads</p>
             <p className="text-2xl font-bold">{total_rows.toLocaleString()}</p>
+            {duplicates_removed > 0 && (
+              <p className="text-xs text-gray-500">{duplicates_removed} duplicate{duplicates_removed !== 1 ? 's' : ''} removed</p>
+            )}
           </div>
         </div>
       </div>
@@ -108,7 +93,7 @@ export default function SummaryStats({ summary }: SummaryStatsProps) {
           {sortedTerritories.slice(0, 5).map(([territory, count]) => (
             <div key={territory} className="flex justify-between text-sm">
               <span className="text-gray-700">
-                {TERRITORY_NAMES[Number(territory)] || `Territory ${territory}`}
+                {territory_cities?.[Number(territory)]?.join(', ') || `Territory ${territory}`}
               </span>
               <span className="font-medium">{count}</span>
             </div>

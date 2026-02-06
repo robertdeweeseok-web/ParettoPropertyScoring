@@ -26,6 +26,10 @@ class ColumnMapping(BaseModel):
     auction_date: Optional[str] = None
     preforeclosure_date: Optional[str] = None
     list_added_date: Optional[str] = None
+    mailing_address: Optional[str] = None
+    mailing_city: Optional[str] = None
+    mailing_state: Optional[str] = None
+    mailing_zip: Optional[str] = None
 
 
 class MappingSuggestion(BaseModel):
@@ -72,6 +76,9 @@ class SummaryStats(BaseModel):
     lead_type_counts: Dict[str, int]
     score_stats: Dict[str, int]
     territory_counts: Dict[int, int]
+    territory_cities: Dict[int, List[str]] = {}
+    duplicates_removed: int = 0
+    available_routes: List[str] = []
 
 
 class ScoreResponse(BaseModel):
@@ -86,6 +93,7 @@ class FilterRequest(BaseModel):
     """Filter parameters for results."""
     territories: Optional[List[int]] = None
     lead_types: Optional[List[str]] = None
+    routes: Optional[List[str]] = None
     top_n: Optional[int] = None
     top_percent: Optional[float] = None
     max_per_territory: Optional[int] = None

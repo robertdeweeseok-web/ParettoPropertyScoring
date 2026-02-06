@@ -7,33 +7,19 @@ import type { FilterOptions } from '@/lib/types';
 interface FilterPanelProps {
   availableTerritories: number[];
   availableLeadTypes: string[];
+  territoryCities: Record<number, string[]>;
+  availableRoutes: string[];
   filters: FilterOptions;
   onFilterChange: (filters: FilterOptions) => void;
 }
-
-const TERRITORY_NAMES: Record<number, string> = {
-  1: 'SW OKC',
-  2: 'Moore',
-  3: 'NW OKC',
-  4: 'Midwest City',
-  5: 'Del City',
-  6: 'Newalla',
-  7: 'Choctaw',
-  8: 'Edmond',
-  9: 'Mustang',
-  10: 'Norman',
-  11: 'El Reno',
-  12: 'Noble',
-  13: 'Shawnee',
-  14: 'Spencer',
-  16: 'Other',
-};
 
 const LEAD_TYPES = ['AUCTION', 'PREFORECLOSURE', 'OTHER'];
 
 export default function FilterPanel({
   availableTerritories,
   availableLeadTypes,
+  territoryCities,
+  availableRoutes,
   filters,
   onFilterChange,
 }: FilterPanelProps) {
@@ -45,6 +31,14 @@ export default function FilterPanel({
       ? current.filter((t) => t !== territory)
       : [...current, territory];
     onFilterChange({ ...filters, territories: updated.length > 0 ? updated : undefined });
+  };
+
+  const handleRouteToggle = (route: string) => {
+    const current = filters.routes || [];
+    const updated = current.includes(route)
+      ? current.filter((r) => r !== route)
+      : [...current, route];
+    onFilterChange({ ...filters, routes: updated.length > 0 ? updated : undefined });
   };
 
   const handleLeadTypeToggle = (type: string) => {
@@ -77,6 +71,7 @@ export default function FilterPanel({
   const hasFilters =
     (filters.territories?.length ?? 0) > 0 ||
     (filters.lead_types?.length ?? 0) > 0 ||
+    (filters.routes?.length ?? 0) > 0 ||
     filters.top_n ||
     filters.top_percent ||
     filters.max_per_territory;
@@ -108,95 +103,115 @@ export default function FilterPanel({
       </div>
 
       {isExpanded && (
-        <div className="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-          {/* Territory Filter */}
-          <div>
-            <label className="label">Territory</label>
-            <div className="space-y-1 max-h-40 overflow-y-auto border rounded-lg p-2">
-              {availableTerritories.sort((a, b) => a - b).map((territory) => (
-                <label key={territory} className="flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-50 px-1 rounded">
-                  <input
-                    type="checkbox"
-                    checked={filters.territories?.includes(territory) ?? false}
-                    onChange={() => handleTerritoryToggle(territory)}
-                    className="rounded border-gray-300"
-                  />
-                  <span>
-                    {TERRITORY_NAMES[territory] || `Territory ${territory}`}
-                  </span>
-                </label>
-              ))}
-            </div>
-          </div>
+        <div className="mt-4 space-y-4">
+          {/* Top row: Route + Territory side by side, then Lead Type */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            {/* Route Filter */}
+            {availableRoutes.length > 0 && (
+              <div>
+                <label className="label">Route</label>
+                <div className="space-y-1 max-h-64 overflow-y-auto border rounded-lg p-2">
+                  {availableRoutes.map((route) => (
+                    <label key={route} className="flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-50 px-1 rounded">
+                      <input
+                        type="checkbox"
+                        checked={filters.routes?.includes(route) ?? false}
+                        onChange={() => handleRouteToggle(route)}
+                        className="rounded border-gray-300"
+                      />
+                      <span>{route}</span>
+                    </label>
+                  ))}
+                </div>
+              </div>
+            )}
 
-          {/* Lead Type Filter */}
-          <div>
-            <label className="label">Lead Type</label>
-            <div className="space-y-1 border rounded-lg p-2">
-              {(availableLeadTypes.length > 0 ? availableLeadTypes : LEAD_TYPES).map((type) => (
-                <label key={type} className="flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-50 px-1 rounded">
-                  <input
-                    type="checkbox"
-                    checked={filters.lead_types?.includes(type) ?? false}
-                    onChange={() => handleLeadTypeToggle(type)}
-                    className="rounded border-gray-300"
-                  />
-                  <span className={`badge ${
-                    type === 'AUCTION' ? 'badge-auction' :
-                    type === 'PREFORECLOSURE' ? 'badge-preforeclosure' :
-                    'badge-other'
-                  }`}>
-                    {type}
-                  </span>
-                </label>
-              ))}
+            {/* Territory Filter */}
+            <div>
+              <label className="label">Territory</label>
+              <div className="space-y-1 max-h-64 overflow-y-auto border rounded-lg p-2">
+                {availableTerritories.sort((a, b) => a - b).map((territory) => (
+                  <label key={territory} className="flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-50 px-1 rounded">
+                    <input
+                      type="checkbox"
+                      checked={filters.territories?.includes(territory) ?? false}
+                      onChange={() => handleTerritoryToggle(territory)}
+                      className="rounded border-gray-300"
+                    />
+                    <span>
+                      {territoryCities[territory]?.join(', ') || `Territory ${territory}`}
+                    </span>
+                  </label>
+                ))}
+              </div>
             </div>
-          </div>
 
-          {/* Top N / Top % */}
-          <div>
-            <label className="label">Limit Results</label>
-            <div className="space-y-2">
-              <div className="flex items-center gap-2">
-                <span className="text-sm text-gray-600 w-16">Top N:</span>
+            {/* Lead Type Filter */}
+            <div>
+              <label className="label">Lead Type</label>
+              <div className="space-y-1 border rounded-lg p-2">
+                {(availableLeadTypes.length > 0 ? availableLeadTypes : LEAD_TYPES).map((type) => (
+                  <label key={type} className="flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-50 px-1 rounded">
+                    <input
+                      type="checkbox"
+                      checked={filters.lead_types?.includes(type) ?? false}
+                      onChange={() => handleLeadTypeToggle(type)}
+                      className="rounded border-gray-300"
+                    />
+                    <span className={`badge ${
+                      type === 'AUCTION' ? 'badge-auction' :
+                      type === 'PREFORECLOSURE' ? 'badge-preforeclosure' :
+                      'badge-other'
+                    }`}>
+                      {type}
+                    </span>
+                  </label>
+                ))}
+              </div>
+            </div>
+
+            {/* Limit & Cap */}
+            <div className="space-y-3">
+              <div>
+                <label className="label">Limit Results</label>
+                <div className="space-y-2">
+                  <div className="flex items-center gap-2">
+                    <span className="text-sm text-gray-600 w-16">Top N:</span>
+                    <input
+                      type="number"
+                      min="1"
+                      value={filters.top_n || ''}
+                      onChange={(e) => handleTopNChange(e.target.value)}
+                      placeholder="e.g., 100"
+                      className="input text-sm"
+                    />
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-sm text-gray-600 w-16">Top %:</span>
+                    <input
+                      type="number"
+                      min="1"
+                      max="100"
+                      value={filters.top_percent || ''}
+                      onChange={(e) => handleTopPercentChange(e.target.value)}
+                      placeholder="e.g., 25"
+                      className="input text-sm"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div>
+                <label className="label">Cap per Territory</label>
                 <input
                   type="number"
                   min="1"
-                  value={filters.top_n || ''}
-                  onChange={(e) => handleTopNChange(e.target.value)}
-                  placeholder="e.g., 100"
-                  className="input text-sm"
-                />
-              </div>
-              <div className="flex items-center gap-2">
-                <span className="text-sm text-gray-600 w-16">Top %:</span>
-                <input
-                  type="number"
-                  min="1"
-                  max="100"
-                  value={filters.top_percent || ''}
-                  onChange={(e) => handleTopPercentChange(e.target.value)}
-                  placeholder="e.g., 25"
-                  className="input text-sm"
+                  value={filters.max_per_territory || ''}
+                  onChange={(e) => handleMaxPerTerritoryChange(e.target.value)}
+                  placeholder="e.g., 50"
+                  className="input"
                 />
               </div>
             </div>
-          </div>
-
-          {/* Cap per Territory */}
-          <div>
-            <label className="label">Cap per Territory</label>
-            <input
-              type="number"
-              min="1"
-              value={filters.max_per_territory || ''}
-              onChange={(e) => handleMaxPerTerritoryChange(e.target.value)}
-              placeholder="e.g., 50"
-              className="input"
-            />
-            <p className="text-xs text-gray-500 mt-1">
-              Maximum leads per territory
-            </p>
           </div>
         </div>
       )}

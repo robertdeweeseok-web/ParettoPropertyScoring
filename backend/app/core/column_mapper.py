@@ -71,6 +71,20 @@ CANONICAL_FIELDS = {
         "list added date", "list_added_date", "date added",
         "added date", "created date", "import date", "lead date"
     ],
+    "mailing_address": [
+        "mailing address", "mailing street address", "mailing_street_address",
+        "mail address", "mail street address", "mailing_address"
+    ],
+    "mailing_city": [
+        "mailing city", "mailing_city", "mail city"
+    ],
+    "mailing_state": [
+        "mailing state", "mailing_state", "mail state"
+    ],
+    "mailing_zip": [
+        "mailing zip", "mailing zip code", "mailing_zip_code",
+        "mailing zipcode", "mailing_zip", "mail zip"
+    ],
 }
 
 # Required vs optional fields
@@ -78,7 +92,8 @@ REQUIRED_FIELDS = ["first_name", "address", "city"]
 OPTIONAL_FIELDS = [
     "last_name", "owner_name", "state", "zip_code", "value_or_arv",
     "ownership_years", "list_id", "tag_id",
-    "auction_date", "preforeclosure_date", "list_added_date"
+    "auction_date", "preforeclosure_date", "list_added_date",
+    "mailing_address", "mailing_city", "mailing_state", "mailing_zip"
 ]
 
 

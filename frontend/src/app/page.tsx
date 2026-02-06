@@ -35,6 +35,8 @@ export default function Home() {
   const [results, setResults] = useState<ScoredLead[]>([]);
   const [allTerritories, setAllTerritories] = useState<number[]>([]);
   const [allLeadTypes, setAllLeadTypes] = useState<string[]>([]);
+  const [territoryCities, setTerritoryCities] = useState<Record<number, string[]>>({});
+  const [availableRoutes, setAvailableRoutes] = useState<string[]>([]);
   const [summary, setSummary] = useState<SummaryStatsType | null>(null);
   const [filters, setFilters] = useState<FilterOptions>({});
   const [selectedPreset, setSelectedPreset] = useState('default');
@@ -75,6 +77,8 @@ export default function Home() {
         // Store all available territories and lead types from unfiltered results
         setAllTerritories([...new Set(response.results.map((r: ScoredLead) => r.Territory_Priority))]);
         setAllLeadTypes([...new Set(response.results.map((r: ScoredLead) => r.Lead_Type))]);
+        setTerritoryCities(response.summary.territory_cities || {});
+        setAvailableRoutes(response.summary.available_routes || []);
         setFilters({});
         setStep('results');
       } catch (err: unknown) {
@@ -173,6 +177,8 @@ export default function Home() {
     setResults([]);
     setAllTerritories([]);
     setAllLeadTypes([]);
+    setTerritoryCities({});
+    setAvailableRoutes([]);
     setSummary(null);
     setFilters({});
     setExportFilename('');
@@ -282,6 +288,8 @@ export default function Home() {
           <FilterPanel
             availableTerritories={availableTerritories}
             availableLeadTypes={availableLeadTypes}
+            territoryCities={territoryCities}
+            availableRoutes={availableRoutes}
             filters={filters}
             onFilterChange={handleFilterChange}
           />

@@ -40,15 +40,28 @@ async def init_db():
         )
     """)
 
-    # Create default preset if it doesn't exist
+    # Create or update default preset to stay in sync with code
     from app.core.defaults import get_default_config
 
+    default_config_json = json.dumps(get_default_config())
     default_exists = await database.fetch_one(
         "SELECT id FROM presets WHERE name = :name",
         {"name": "default"}
     )
 
-    if not default_exists:
+    if default_exists:
+        await database.execute(
+            """
+            UPDATE presets SET config = :config, updated_at = :updated_at
+            WHERE name = :name
+            """,
+            {
+                "name": "default",
+                "config": default_config_json,
+                "updated_at": datetime.utcnow(),
+            }
+        )
+    else:
         await database.execute(
             """
             INSERT INTO presets (name, config, created_at, updated_at)
@@ -56,7 +69,7 @@ async def init_db():
             """,
             {
                 "name": "default",
-                "config": json.dumps(get_default_config()),
+                "config": default_config_json,
                 "created_at": datetime.utcnow(),
                 "updated_at": datetime.utcnow(),
             }

@@ -20,7 +20,7 @@ DEFAULT_CONFIG: Dict[str, Any] = {
             {"max_days": 30, "points": 10},
             {"max_days": 60, "points": 7},
             {"max_days": 120, "points": 4},
-            {"max_days": float("inf"), "points": 2},
+            {"max_days": 999999, "points": 2},
         ],
         "foreclosure_past": 2,  # Points for past auction dates (redemption period)
         # Preforeclosure uses same tiers as foreclosure now
@@ -29,7 +29,7 @@ DEFAULT_CONFIG: Dict[str, Any] = {
             {"max_days": 30, "points": 10},
             {"max_days": 60, "points": 7},
             {"max_days": 120, "points": 4},
-            {"max_days": float("inf"), "points": 2},
+            {"max_days": 999999, "points": 2},
         ],
         "preforeclosure_no_date": 2,  # Points when no date available
     },
@@ -63,10 +63,11 @@ DEFAULT_CONFIG: Dict[str, Any] = {
         "moore": 2,
         "midwest city": 4,
         "del city": 5,
-        "yukon": 5,
-        "bethany": 5,
-        "warr acres": 5,
+        "yukon": 9,
+        "bethany": 9,
+        "warr acres": 9,
         "the village": 6,
+        "village": 6,  # Alternative name for The Village
         "nichols hills": 6,
         # Inner ring suburbs
         "newalla": 6,
@@ -103,11 +104,11 @@ DEFAULT_CONFIG: Dict[str, Any] = {
         2: 15,   # Moore
         3: 13,   # NW OKC
         4: 10,   # Midwest City
-        5: 10,   # Del City, Yukon, Bethany, Warr Acres
+        5: 10,   # Del City
         6: 7,    # The Village, Nichols Hills, Newalla
         7: 7,    # Choctaw, Harrah, Jones
         8: 7,    # Luther, Edmond
-        9: 7,    # Mustang
+        9: 7,    # Mustang, Yukon, Bethany, Warr Acres
         10: 7,   # Norman
         11: 4,   # El Reno
         12: 4,   # Noble
@@ -115,6 +116,26 @@ DEFAULT_CONFIG: Dict[str, Any] = {
         14: 4,   # Spencer, Piedmont, Guthrie, Newcastle, Blanchard, Tuttle
         15: 0,   # Purcell, Lexington, Slaughterville, Sperry
         16: 0,   # Unknown/Other
+    },
+    # Recommended driving routes - maps route name to list of city names (lowercased)
+    # OKC directions use special keys: "oklahoma city:sw", "oklahoma city:nw", "oklahoma city:ne"
+    "routes": {
+        "Route 1: South Metro": [
+            "oklahoma city:sw", "moore", "norman", "del city", "midwest city",
+            "collinsville", "newalla", "purcell", "washington", "choctaw", "noble",
+        ],
+        "Route 2: North Metro": [
+            "oklahoma city:nw", "nichols hills", "the village", "village",
+        ],
+        "Route 3: Edmond Area": [
+            "edmond", "luther", "guthrie",
+        ],
+        "Route 4: Northeast Metro": [
+            "oklahoma city:ne", "spencer", "jones",
+        ],
+        "Route 5: West Metro": [
+            "bethany", "yukon", "el reno", "mustang", "warr acres", "piedmont",
+        ],
     },
 }
 
